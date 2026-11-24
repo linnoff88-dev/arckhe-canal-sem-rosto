@@ -1,6 +1,6 @@
-# 1. Escolher o assunto
+﻿# 1. Escolher o assunto
 
-**O que fazer:** abra o [kit youtube-bombando](https://inematds.github.io/youtube-bombando/guia/), escolha seus nichos e gere ou baixe `dados.json`. Salve os dados reais fora deste repositório.
+**O que fazer:** abra o [kit youtube-bombando](https://linnoff88-dev.github.io/ escolha seus nichos e gere ou baixe `dados.json`. Salve os dados reais fora deste repositÃ³rio.
 
 **Comando:**
 
@@ -8,12 +8,12 @@
 python3 pautas.py /caminho/dados.json
 ```
 
-Leia `saida/pautas.md`. Fator 3× quer dizer três vezes a mediana recente do próprio canal. Não é uma comparação com os maiores canais. Pequenos e médios ajudam a observar se um assunto encontra público sem depender tanto de uma audiência já enorme. Isso é um sinal, não uma prova de causa.
+Leia `saida/pautas.md`. Fator 3Ã— quer dizer trÃªs vezes a mediana recente do prÃ³prio canal. NÃ£o Ã© uma comparaÃ§Ã£o com os maiores canais. Pequenos e mÃ©dios ajudam a observar se um assunto encontra pÃºblico sem depender tanto de uma audiÃªncia jÃ¡ enorme. Isso Ã© um sinal, nÃ£o uma prova de causa.
 
-O filtro pede pelo menos 1.000 views e cinco vídeos na amostra da mediana. Isso reduz o ruído de um normal muito pequeno. A pauta precisa aparecer em pelo menos dois canais distintos. Um canal sozinho fica em sinais fracos. Humor e reação ficam fora do método.
+O filtro pede pelo menos 1.000 views e cinco vÃ­deos na amostra da mediana. Isso reduz o ruÃ­do de um normal muito pequeno. A pauta precisa aparecer em pelo menos dois canais distintos. Um canal sozinho fica em sinais fracos. Humor e reaÃ§Ã£o ficam fora do mÃ©todo.
 
-Escolha uma pauta que você consegue demonstrar. Veja quantos canais sustentam o sinal, o fator mediano, a idade dos vídeos e a faixa mais comum. O percentual de “peso do conteúdo” é contexto do nicho inteiro, não a chance de seu vídeo dar certo.
+Escolha uma pauta que vocÃª consegue demonstrar. Veja quantos canais sustentam o sinal, o fator mediano, a idade dos vÃ­deos e a faixa mais comum. O percentual de â€œpeso do conteÃºdoâ€ Ã© contexto do nicho inteiro, nÃ£o a chance de seu vÃ­deo dar certo.
 
-**Erro comum:** copiar um título ou perseguir um número isolado. Use o assunto e construa um exemplo próprio. Se só um ou nenhum assunto passar, espere outra rodada ou amplie a pesquisa; não transforme sinal fraco em pauta confirmada.
+**Erro comum:** copiar um tÃ­tulo ou perseguir um nÃºmero isolado. Use o assunto e construa um exemplo prÃ³prio. Se sÃ³ um ou nenhum assunto passar, espere outra rodada ou amplie a pesquisa; nÃ£o transforme sinal fraco em pauta confirmada.
 
-[Próxima etapa: roteiro](2-roteiro-com-gancho.md).
+[PrÃ³xima etapa: roteiro](2-roteiro-com-gancho.md).

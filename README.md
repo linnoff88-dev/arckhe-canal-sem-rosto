@@ -6,7 +6,7 @@
 </div>
 
 
-[![Seu canal sem rosto](guia/assets/banner.jpg)](https://inematds.github.io/canal-sem-rosto/guia/)
+[![Seu canal sem rosto](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
 
 **ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
@@ -14,11 +14,11 @@
 
 ## O que Ã©
 
-Muita gente quer ter um canal sobre IA, mas nÃ£o quer aparecer. No nosso radar do YouTube, o que mais puxou as views foi o assunto, nÃ£o quem aparece. O **canal sem rosto com radar** Ã© um mÃ©todo em 5 etapas e um kit grÃ¡tis: ele lÃª o radar do que estÃ¡ bombando, separa os assuntos em que canais pequenos e mÃ©dios furaram a bolha e sugere pautas com os nÃºmeros e um formato sem rosto para cada uma. VocÃª precisa de um computador com Python e do radar [youtube-bombando](https://inematds.github.io/youtube-bombando/guia/) (tambÃ©m grÃ¡tis). NÃ£o hÃ¡ promessa de dinheiro nem de views: o radar mostra uma chance.
+Muita gente quer ter um canal sobre IA, mas nÃ£o quer aparecer. No nosso radar do YouTube, o que mais puxou as views foi o assunto, nÃ£o quem aparece. O **canal sem rosto com radar** Ã© um mÃ©todo em 5 etapas e um kit grÃ¡tis: ele lÃª o radar do que estÃ¡ bombando, separa os assuntos em que canais pequenos e mÃ©dios furaram a bolha e sugere pautas com os nÃºmeros e um formato sem rosto para cada uma. VocÃª precisa de um computador com Python e do radar [youtube-bombando](https://linnoff88-dev.github.io/ (tambÃ©m grÃ¡tis). NÃ£o hÃ¡ promessa de dinheiro nem de views: o radar mostra uma chance.
 
 ## ðŸ“– Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/canal-sem-rosto/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/
 
 ðŸŽ¬ VÃ­deo: https://www.youtube.com/watch?v=HqBKgxhUHak Â· Short: https://youtube.com/shorts/LQY5YGVvTHE
 
@@ -29,7 +29,7 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/canal-sem-
 Tenha Git e Python 3.10 ou mais recente. SÃ³ usamos a biblioteca padrÃ£o: nada de pip, chaves ou chamadas de API. O kit lÃª um arquivo local.
 
 ```bash
-git clone https://github.com/inematds/canal-sem-rosto
+git clone https://github.com/linnoff88-dev/canal-sem-rosto
 cd canal-sem-rosto
 python3 --version
 ```
@@ -54,7 +54,7 @@ python3 pautas.py
 python3 pautas.py /caminho/dados.json --saida saida --n 10 --piso-views 1000 --fator 3 --amostra 5
 ```
 
-O radar grava o arquivo em `painel/dados.json`, dentro da pasta dele. Sem caminho, o kit procura na pasta ao lado (`../youtube-bombando/painel/dados.json`), em `~/projetos/youtube-bombando/painel/dados.json` e em `~/youtube-bombando/painel/dados.json`. Se nÃ£o achar, diz onde procurou e termina com cÃ³digo 2. Gere ou baixe os dados pelo [guia do radar](https://inematds.github.io/youtube-bombando/guia/). Mantenha dados reais fora do repositÃ³rio.
+O radar grava o arquivo em `painel/dados.json`, dentro da pasta dele. Sem caminho, o kit procura na pasta ao lado (`../youtube-bombando/painel/dados.json`), em `~/projetos/youtube-bombando/painel/dados.json` e em `~/youtube-bombando/painel/dados.json`. Se nÃ£o achar, diz onde procurou e termina com cÃ³digo 2. Gere ou baixe os dados pelo [guia do radar](https://linnoff88-dev.github.io/ Mantenha dados reais fora do repositÃ³rio.
 
 ## Como o filtro funciona
 
@@ -83,7 +83,7 @@ Veja o [mÃ©todo completo](metodo/README.md) e as [regras do YouTube conferidas
 
 ## O processo, do inÃ­cio ao fim
 
-1. ðŸ§  **VocÃª:** escolha um assunto amplo e gere/baixe `dados.json` na ferramenta do [radar](https://inematds.github.io/youtube-bombando/guia/).
+1. ðŸ§  **VocÃª:** escolha um assunto amplo e gere/baixe `dados.json` na ferramenta do [radar](https://linnoff88-dev.github.io/
 2. âš™ï¸ **Script:** execute `python3 pautas.py /caminho/dados.json`. Leia os nÃºmeros em `saida/pautas.md`.
 3. ðŸ§  **VocÃª:** escolha uma pauta com pelo menos dois canais. Escreva uma dor, uma promessa e um teste prÃ³prio no seu editor de texto. Siga [o roteiro](metodo/2-roteiro-com-gancho.md).
 4. ðŸ§  **VocÃª:** grave a tela ou desenhe um diagrama, faÃ§a o teste e explique com sua narraÃ§Ã£o ou escrita. Use seu gravador de tela e editor de vÃ­deo.
@@ -117,7 +117,7 @@ python3 -m unittest discover -s tests
 
 ## LicenÃ§a
 
-[MIT](LICENSE), inematds, 2026. VersÃ£o [1.0.0](VERSION).
+[MIT](LICENSE), linnoff88-dev, 2026. VersÃ£o [1.0.0](VERSION).
 
 ---
 
