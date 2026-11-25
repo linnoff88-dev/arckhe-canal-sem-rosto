@@ -37,7 +37,7 @@ class KitTests(unittest.TestCase):
         self.assertEqual(pautas.filtrar([video()],amostra=6),[])
 
     def test_temas(self):
-        self.assertEqual(pautas.tema_de('AUTOMACAO')['rotulo'], 'automação e agentes')
+        self.assertEqual(pautas.tema_de('AUTOMACAO')['rotulo'], 'automaçêo e agentes')
         self.assertEqual(pautas.tema_de('quis construir')['rotulo'], 'geral do nicho')
         self.assertEqual(pautas.tema_de('UI: painel')['rotulo'], 'visual e interface')
         self.assertEqual(pautas.tema_de('um full course!')['rotulo'], 'curso ou guia completo do zero')
@@ -98,7 +98,7 @@ class KitTests(unittest.TestCase):
             self.assertFalse((Path(tmp)/'detalhes-PRIVADO.md').exists())
             proc=self.cli('pautas.py',DADOS,'--saida',tmp,'--detalhes')
             self.assertEqual(proc.returncode,0,proc.stderr)
-            self.assertIn('não publique este arquivo',proc.stdout)
+            self.assertIn('nêo publique este arquivo',proc.stdout)
             privado=Path(tmp)/'detalhes-PRIVADO.md'
             self.assertIn(dados['videos'][0]['titulo'],privado.read_text())
             self.assertEqual(privado.stat().st_mode & 0o777,0o600)
@@ -124,7 +124,7 @@ class KitTests(unittest.TestCase):
             self.assertEqual(self.cli('checa_sem_fonte.py',DADOS,tmp).returncode,0)
 
     def test_comuns(self):
-        self.assertEqual(checa_sem_fonte.termos_de({'videos':[dict(canal='curso',titulo='automação',id='abc',pessoa='sobre')]}),set())
+        self.assertEqual(checa_sem_fonte.termos_de({'videos':[dict(canal='curso',titulo='automaçêo',id='abc',pessoa='sobre')]}),set())
 
     def test_faltantes_e_nulos(self):
         r=pautas.montar_pautas({'videos':[{},video(porte=None),video(fator_canal=None)],'porque':None})
@@ -147,7 +147,7 @@ class KitTests(unittest.TestCase):
         self.assertNotIn('Canal Inventado Alfa',json.dumps(r,ensure_ascii=False))
 
     def test_canal_com_nome_de_produto_nao_apaga_o_nicho(self):
-        # Um canal chamado só "Produto" não pode mascarar o nicho "produto code" (o nicho é do usuário).
+        # Um canal chamado só "Produto" nêo pode mascarar o nicho "produto code" (o nicho é do usuário).
         vs=[video(id=f'v{i}',canal='Produto',channel_id=f'c{i}',nichos=['produto code']) for i in range(2)]
         vs[1]['canal']='Outro Canal Beta'
         r=pautas.montar_pautas({'videos':vs})

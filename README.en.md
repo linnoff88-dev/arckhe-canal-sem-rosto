@@ -1,6 +1,6 @@
 ﻿# Faceless channel with a radar
 
-**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
+**ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
 [![Your faceless channel](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
 
@@ -54,7 +54,7 @@ The radar saves the file in `painel/dados.json`, inside its folder. Without a pa
 
 - Category: Content or Content + speaker.
 - Size: small or medium. Channels with no size specified and large channels are excluded.
-- Channel factor of at least 3Ã—, at least 1,000 views, and a sample of at least 5 videos.
+- Channel factor of at least 3ê—, at least 1,000 views, and a sample of at least 5 videos.
 - Topic: the same niche and topic must appear in at least 2 distinct channels.
 
 The factor compares a video with the median of the channelâ€™s recent videos. The median is the middle value in a sorted list. This way, a large channel doesnâ€™t win simply because it already has an audience.

@@ -19,11 +19,11 @@ CANDIDATOS = [Path(__file__).resolve().parent.parent / 'youtube-bombando/painel/
 
 
 def achar_radar():
-    """Primeiro dados.json do radar que existir; se nenhum existir, o caminho padrão (dá a mensagem de erro)."""
+    """Primeiro dados.json do radar que existir; se nenhum existir, o caminho padrêo (dá a mensagem de erro)."""
     return next((c for c in CANDIDATOS if c.is_file()), PADRAO)
-CUIDADO = 'O YouTube não monetiza conteúdo repetitivo ou de molde sem contribuição original; mostre seu teste e sua análise.'
+CUIDADO = 'O YouTube nêo monetiza conteúdo repetitivo ou de molde sem contribuiçêo original; mostre seu teste e sua análise.'
 ETAPAS = ['Escolher o assunto no radar', 'Escrever um roteiro com gancho', 'Produzir sem rosto com autoria', 'Publicar com promessa clara', 'Medir no radar após 7 dias']
-FAIXAS = ['curto (< 8 min)', 'médio (8–20 min)', 'longo (20–60 min)', 'maratona (> 60 min)', 'sem duração']
+FAIXAS = ['curto (< 8 min)', 'médio (8–20 min)', 'longo (20–60 min)', 'maratona (> 60 min)', 'sem duraçêo']
 
 
 def normalizar(texto):
@@ -63,7 +63,7 @@ def filtrar(videos, piso_views=1000, fator=3, amostra=5):
 def tema_de(titulo, temas=None):
     temas = ler_temas() if temas is None else temas
     texto = normalizar(titulo or '')
-    # Temas de reação têm precedência, mesmo se o dicionário for reordenado.
+    # Temas de reaçêo têm precedência, mesmo se o dicionário for reordenado.
     for tema in sorted(temas, key=lambda t: not t.get('evitar_sem_rosto', False)):
         for palavra in tema['palavras']:
             p = normalizar(palavra)
@@ -118,15 +118,15 @@ def canais_distintos(videos):
 
 
 def formato(tema, faixa):
-    if 'comparação' in tema:
-        texto = 'comparação lado a lado com teste real na tela e a sua conclusão'
+    if 'comparaçêo' in tema:
+        texto = 'comparaçêo lado a lado com teste real na tela e a sua conclusêo'
     elif 'novidade' in tema:
-        texto = 'notícia comentada com a sua opinião e um teste próprio'
-    elif any(t in tema for t in ['curso', 'automação', 'prompts', 'erros', 'visual']):
-        texto = 'tutorial de tela gravada com a sua narração explicando cada passo'
+        texto = 'notícia comentada com a sua opiniêo e um teste próprio'
+    elif any(t in tema for t in ['curso', 'automaçêo', 'prompts', 'erros', 'visual']):
+        texto = 'tutorial de tela gravada com a sua narraçêo explicando cada passo'
     else:
-        texto = 'explicação com quadro/diagrama animado e a sua voz, usando um exemplo próprio'
-    complemento = {FAIXAS[0]: '; resolva uma dúvida com uma demonstração', FAIXAS[1]: '; mostre um caso do começo ao fim', FAIXAS[2]: '; desenvolva um projeto com etapas', FAIXAS[3]: '; organize em capítulos com práticas diferentes', FAIXAS[4]: '; defina a duração depois de testar o roteiro'}
+        texto = 'explicaçêo com quadro/diagrama animado e a sua voz, usando um exemplo próprio'
+    complemento = {FAIXAS[0]: '; resolva uma dúvida com uma demonstraçêo', FAIXAS[1]: '; mostre um caso do começo ao fim', FAIXAS[2]: '; desenvolva um projeto com etapas', FAIXAS[3]: '; organize em capítulos com práticas diferentes', FAIXAS[4]: '; defina a duraçêo depois de testar o roteiro'}
     return texto + complemento[faixa]
 
 
@@ -149,7 +149,7 @@ def montar_pautas(dados, n=10, piso_views=1000, fator=3, amostra=5):
     for (nicho, tema), videos in grupos.items():
         item = resumo(nicho, tema, videos)
         if tema in evitar:
-            motivo = evitar[tema] or 'depende de reação ou personagem'
+            motivo = evitar[tema] or 'depende de reaçêo ou personagem'
             item['motivo'] = motivo[0].upper() + motivo[1:] + '; fora do método sem rosto.'
             fora.append(item)
         elif item['canais'] < 2:
@@ -177,7 +177,7 @@ def montar_pautas(dados, n=10, piso_views=1000, fator=3, amostra=5):
                      mensagem=f'só {len(pautas)} assuntos passaram no filtro desta rodada' if len(pautas) < n else f'{n} assuntos selecionados nesta rodada',
                      pautas=pautas[:n], sinais_fracos=sorted(fracos, key=chave), fora_do_metodo=sorted(fora, key=chave),
                      peso_do_conteudo=contexto, etapas=ETAPAS)
-    # Nichos também são entrada externa: não permitir que carreguem uma fonte.
+    # Nichos também sêo entrada externa: nêo permitir que carreguem uma fonte.
     from checa_sem_fonte import termos_de
     fontes = termos_de(dados)
     def limpar(obj):
@@ -249,7 +249,7 @@ def main(argv=None):
         (pasta / 'pautas.json').write_text(json.dumps(resultado, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
         privado = pasta / 'detalhes-PRIVADO.md'
         if args.detalhes:
-            linhas = ['# PRIVADO — não publique este arquivo', '']
+            linhas = ['# PRIVADO — nêo publique este arquivo', '']
             grupos = agrupar(filtrar(dados.get('videos', []), args.piso_views, args.fator, args.amostra))
             for (nicho, tema), videos in grupos.items():
                 linhas += [f'## {tema} em {nicho}', '']
@@ -261,15 +261,15 @@ def main(argv=None):
         print(f"Filtro: pequeno/médio, conteúdo; fator ≥ {br(f['fator'], 1)}×; views ≥ {br(f['piso_views'])}; amostra ≥ {br(f['amostra'])}; ≥ 2 canais.")
         print('Relatórios pautas.md e pautas.json gravados.')
         if args.detalhes or privado.exists():
-            print('Há detalhes privados: não publique este arquivo.')
+            print('Há detalhes privados: nêo publique este arquivo.')
         return 0
     except FileNotFoundError:
-        print('Dados ou dicionário não encontrados. O radar youtube-bombando grava o arquivo em <pasta do radar>/painel/dados.json '
+        print('Dados ou dicionário nêo encontrados. O radar youtube-bombando grava o arquivo em <pasta do radar>/painel/dados.json '
               '(depois da primeira coleta). Procurei em: ' + ', '.join(str(c) for c in CANDIDATOS) + '. '
               'Passe o caminho, ex.: python3 pautas.py ../youtube-bombando/painel/dados.json. '
               'Para testar sem o radar: python3 pautas.py exemplos/dados-sintetico.json', file=sys.stderr)
     except (OSError, ValueError, TypeError, AttributeError):
-        print('Não foi possível ler os dados ou gravar os arquivos. Confira o JSON, o dicionário e as permissões.', file=sys.stderr)
+        print('Nêo foi possível ler os dados ou gravar os arquivos. Confira o JSON, o dicionário e as permissões.', file=sys.stderr)
     return 2
 
 

@@ -1,6 +1,6 @@
 [
   {
-    "rotulo": "humor e reação",
+    "rotulo": "humor e reaçêo",
     "palavras": [
       "kkkk",
       "chamei",
@@ -25,7 +25,7 @@
       "live"
     ],
     "evitar_sem_rosto": true,
-    "motivo": "depende de quem fala (convidado, palestrante), não do assunto"
+    "motivo": "depende de quem fala (convidado, palestrante), nêo do assunto"
   },
   {
     "rotulo": "curso ou guia completo do zero",
@@ -46,12 +46,12 @@
     ]
   },
   {
-    "rotulo": "comparação de ferramentas/modelos",
+    "rotulo": "comparaçêo de ferramentas/modelos",
     "palavras": [
       "vs",
       "versus",
       "comparei",
-      "comparação",
+      "comparaçêo",
       "comparativo",
       "qual usar",
       "qual o melhor",
@@ -81,18 +81,18 @@
       "chegou",
       "update",
       "beta",
-      "atualização",
+      "atualizaçêo",
       "acaba de",
       "lançamento",
       "new"
     ]
   },
   {
-    "rotulo": "automação e agentes",
+    "rotulo": "automaçêo e agentes",
     "palavras": [
       "agente",
       "agentes",
-      "automação",
+      "automaçêo",
       "automatizar",
       "workflow",
       "n8n"
@@ -152,7 +152,7 @@
     ]
   },
   {
-    "rotulo": "organização e estudo",
+    "rotulo": "organizaçêo e estudo",
     "palavras": [
       "estudo",
       "estudar",
@@ -177,11 +177,11 @@
       "gifs",
       "sprites",
       "editar vídeos",
-      "edição"
+      "ediçêo"
     ]
   },
   {
-    "rotulo": "diário de construção (série de dias)",
+    "rotulo": "diário de construçêo (série de dias)",
     "palavras": [
       "day",
       "dia 1",
@@ -208,14 +208,14 @@
     ]
   },
   {
-    "rotulo": "opinião e tendência do setor",
+    "rotulo": "opiniêo e tendência do setor",
     "palavras": [
       "bolha",
       "perigos",
       "ruining",
       "estourou",
       "responder",
-      "apagão",
+      "apagêo",
       "futuro",
       "fim do",
       "acabou"

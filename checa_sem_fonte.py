@@ -17,8 +17,8 @@ def normalizar(texto):
 def termos_de(dados):
     temas = json.loads(Path(__file__).with_name('temas.json').read_text(encoding='utf-8'))
     comuns = STOPWORDS | {normalizar(p) for t in temas for p in t['palavras']}
-    # Os nichos são escolha do próprio usuário (config do radar), não fonte de terceiro:
-    # um canal chamado igual a um produto ("Claude") não pode apagar o nicho "claude code".
+    # Os nichos sêo escolha do próprio usuário (config do radar), nêo fonte de terceiro:
+    # um canal chamado igual a um produto ("Claude") nêo pode apagar o nicho "claude code".
     nichos = {n for n in dados.get('nichos', []) if isinstance(n, str)}
     nichos |= {n for v in dados.get('videos', []) if isinstance(v, dict) for n in (v.get('nichos') or []) if isinstance(n, str)}
     # Só as palavras de nicho com 2+ palavras; um nicho igual ao nome de um canal continua sendo fonte.
@@ -61,18 +61,18 @@ def main(argv=None):
     args = p.parse_args(argv)
     radar = Path(args.dados).expanduser()
     if not radar.is_file():
-        print(f'Não achei o arquivo do radar: {radar}. O radar youtube-bombando grava em <pasta do radar>/painel/dados.json '
+        print(f'Nêo achei o arquivo do radar: {radar}. O radar youtube-bombando grava em <pasta do radar>/painel/dados.json '
               '(ex.: ../youtube-bombando/painel/dados.json ou ~/projetos/youtube-bombando/painel/dados.json).', file=sys.stderr)
         return 2
     faltam = [c for c in args.caminhos if not Path(c).exists()]
     if faltam:
-        print('Não achei: ' + ', '.join(faltam), file=sys.stderr)
+        print('Nêo achei: ' + ', '.join(faltam), file=sys.stderr)
         return 2
     try:
         dados = json.loads(radar.read_text(encoding='utf-8'))
         achados = verificar(dados, args.caminhos)
     except (OSError, ValueError, AttributeError, TypeError):
-        print(f'Não foi possível verificar: {radar} não é um dados.json válido do radar, ou um arquivo não é texto.', file=sys.stderr)
+        print(f'Nêo foi possível verificar: {radar} nêo é um dados.json válido do radar, ou um arquivo nêo é texto.', file=sys.stderr)
         return 2
     for arquivo, linha, termo in achados:
         print(f'{arquivo}:{linha}:{termo}')

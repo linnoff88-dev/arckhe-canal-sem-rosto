@@ -19,7 +19,7 @@
       "categoria": "Conteúdo",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 1",
-      "descricao": "Descrição sintética reservada 1",
+      "descricao": "Descriçêo sintética reservada 1",
       "nichos": [
         "agentes de ia",
         "chatgpt"
@@ -39,7 +39,7 @@
       "categoria": "Conteúdo",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 2",
-      "descricao": "Descrição sintética reservada 2",
+      "descricao": "Descriçêo sintética reservada 2",
       "nichos": [
         "agentes de ia",
         "chatgpt"
@@ -59,7 +59,7 @@
       "categoria": "Conteúdo + quem fala",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 3",
-      "descricao": "Descrição sintética reservada 3",
+      "descricao": "Descriçêo sintética reservada 3",
       "nichos": [
         "agentes de ia"
       ]
@@ -78,7 +78,7 @@
       "categoria": "Conteúdo",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 4",
-      "descricao": "Descrição sintética reservada 4",
+      "descricao": "Descriçêo sintética reservada 4",
       "nichos": [
         "agentes de ia"
       ]
@@ -97,7 +97,7 @@
       "categoria": "Conteúdo",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 5",
-      "descricao": "Descrição sintética reservada 5",
+      "descricao": "Descriçêo sintética reservada 5",
       "nichos": [
         "agentes de ia"
       ]
@@ -116,7 +116,7 @@
       "categoria": "Conteúdo",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 6",
-      "descricao": "Descrição sintética reservada 6",
+      "descricao": "Descriçêo sintética reservada 6",
       "nichos": [
         "agentes de ia"
       ]
@@ -135,7 +135,7 @@
       "categoria": "Conteúdo",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 7",
-      "descricao": "Descrição sintética reservada 7",
+      "descricao": "Descriçêo sintética reservada 7",
       "nichos": [
         "agentes de ia"
       ]
@@ -154,7 +154,7 @@
       "categoria": "Conteúdo",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 8",
-      "descricao": "Descrição sintética reservada 8",
+      "descricao": "Descriçêo sintética reservada 8",
       "nichos": [
         "agentes de ia"
       ]
@@ -173,7 +173,7 @@
       "categoria": "Conteúdo",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 9",
-      "descricao": "Descrição sintética reservada 9",
+      "descricao": "Descriçêo sintética reservada 9",
       "nichos": [
         "agentes de ia"
       ]
@@ -192,7 +192,7 @@
       "categoria": "Conteúdo",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 10",
-      "descricao": "Descrição sintética reservada 10",
+      "descricao": "Descriçêo sintética reservada 10",
       "nichos": [
         "agentes de ia"
       ]
@@ -211,7 +211,7 @@
       "categoria": "Sem dados",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 11",
-      "descricao": "Descrição sintética reservada 11",
+      "descricao": "Descriçêo sintética reservada 11",
       "nichos": [
         "agentes de ia"
       ]
@@ -230,14 +230,14 @@
       "categoria": "Conteúdo",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 12",
-      "descricao": "Descrição sintética reservada 12",
+      "descricao": "Descriçêo sintética reservada 12",
       "nichos": [
         "agentes de ia"
       ]
     },
     {
       "id": "video_sintetico_012",
-      "titulo": "Automação de tarefa fictícia — exercício 13",
+      "titulo": "Automaçêo de tarefa fictícia — exercício 13",
       "canal": "Canal Fictício 1",
       "channel_id": "canal_sintetico_1",
       "duracao": 420,
@@ -249,14 +249,14 @@
       "categoria": "Conteúdo",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 13",
-      "descricao": "Descrição sintética reservada 13",
+      "descricao": "Descriçêo sintética reservada 13",
       "nichos": [
         "agentes de ia"
       ]
     },
     {
       "id": "video_sintetico_013",
-      "titulo": "Automação de tarefa fictícia — exercício 14",
+      "titulo": "Automaçêo de tarefa fictícia — exercício 14",
       "canal": "Canal Fictício 2",
       "channel_id": "canal_sintetico_2",
       "duracao": 480,
@@ -268,14 +268,14 @@
       "categoria": "Conteúdo",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 14",
-      "descricao": "Descrição sintética reservada 14",
+      "descricao": "Descriçêo sintética reservada 14",
       "nichos": [
         "agentes de ia"
       ]
     },
     {
       "id": "video_sintetico_014",
-      "titulo": "Automação de tarefa fictícia — exercício 15",
+      "titulo": "Automaçêo de tarefa fictícia — exercício 15",
       "canal": "Canal Fictício 3",
       "channel_id": "canal_sintetico_3",
       "duracao": 1200,
@@ -287,14 +287,14 @@
       "categoria": "Conteúdo",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 15",
-      "descricao": "Descrição sintética reservada 15",
+      "descricao": "Descriçêo sintética reservada 15",
       "nichos": [
         "agentes de ia"
       ]
     },
     {
       "id": "video_sintetico_015",
-      "titulo": "Automação de tarefa fictícia — exercício 16",
+      "titulo": "Automaçêo de tarefa fictícia — exercício 16",
       "canal": "Canal Fictício 4",
       "channel_id": "canal_sintetico_4",
       "duracao": 3600,
@@ -306,7 +306,7 @@
       "categoria": "Conteúdo",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 16",
-      "descricao": "Descrição sintética reservada 16",
+      "descricao": "Descriçêo sintética reservada 16",
       "nichos": [
         "agentes de ia"
       ]
@@ -325,7 +325,7 @@
       "categoria": "Conteúdo",
       "n_amostra": 2,
       "pessoa": "Pessoa Inventada 17",
-      "descricao": "Descrição sintética reservada 17",
+      "descricao": "Descriçêo sintética reservada 17",
       "nichos": [
         "agentes de ia"
       ]
@@ -344,7 +344,7 @@
       "categoria": "Conteúdo",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 18",
-      "descricao": "Descrição sintética reservada 18",
+      "descricao": "Descriçêo sintética reservada 18",
       "nichos": [
         "agentes de ia"
       ]
@@ -363,7 +363,7 @@
       "categoria": "Conteúdo",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 19",
-      "descricao": "Descrição sintética reservada 19",
+      "descricao": "Descriçêo sintética reservada 19",
       "nichos": []
     },
     {
@@ -380,7 +380,7 @@
       "categoria": "Conteúdo",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 20",
-      "descricao": "Descrição sintética reservada 20",
+      "descricao": "Descriçêo sintética reservada 20",
       "nichos": null
     },
     {
@@ -397,7 +397,7 @@
       "categoria": "Conteúdo",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 21",
-      "descricao": "Descrição sintética reservada 21",
+      "descricao": "Descriçêo sintética reservada 21",
       "nichos": [
         "agentes de ia"
       ]
@@ -416,7 +416,7 @@
       "categoria": "Conteúdo",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 22",
-      "descricao": "Descrição sintética reservada 22",
+      "descricao": "Descriçêo sintética reservada 22",
       "nichos": [
         "agentes de ia"
       ]
@@ -435,7 +435,7 @@
       "categoria": "Conteúdo",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 23",
-      "descricao": "Descrição sintética reservada 23",
+      "descricao": "Descriçêo sintética reservada 23",
       "nichos": [
         "agentes de ia"
       ]
@@ -454,7 +454,7 @@
       "categoria": "Conteúdo",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 24",
-      "descricao": "Descrição sintética reservada 24",
+      "descricao": "Descriçêo sintética reservada 24",
       "nichos": [
         "agentes de ia"
       ]
@@ -473,7 +473,7 @@
       "categoria": "Conteúdo",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 25",
-      "descricao": "Descrição sintética reservada 25",
+      "descricao": "Descriçêo sintética reservada 25",
       "nichos": [
         "agentes de ia"
       ]
@@ -492,7 +492,7 @@
       "categoria": "Conteúdo",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 26",
-      "descricao": "Descrição sintética reservada 26",
+      "descricao": "Descriçêo sintética reservada 26",
       "nichos": [
         "agentes de ia"
       ]
@@ -511,7 +511,7 @@
       "categoria": "Conteúdo",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 27",
-      "descricao": "Descrição sintética reservada 27",
+      "descricao": "Descriçêo sintética reservada 27",
       "nichos": [
         "agentes de ia"
       ]
@@ -530,7 +530,7 @@
       "categoria": "Conteúdo",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 28",
-      "descricao": "Descrição sintética reservada 28",
+      "descricao": "Descriçêo sintética reservada 28",
       "nichos": [
         "agentes de ia"
       ]
@@ -549,7 +549,7 @@
       "categoria": "Conteúdo",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 29",
-      "descricao": "Descrição sintética reservada 29",
+      "descricao": "Descriçêo sintética reservada 29",
       "nichos": [
         "agentes de ia"
       ]
@@ -568,7 +568,7 @@
       "categoria": "Conteúdo",
       "n_amostra": 8,
       "pessoa": "Pessoa Inventada 30",
-      "descricao": "Descrição sintética reservada 30",
+      "descricao": "Descriçêo sintética reservada 30",
       "nichos": [
         "agentes de ia"
       ]
