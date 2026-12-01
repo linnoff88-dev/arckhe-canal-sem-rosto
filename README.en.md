@@ -2,17 +2,17 @@
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
-[![Your faceless channel](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![Your faceless channel](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/
 
 > You can have a channel without showing your face. What makes it grow is the right topic, not the camera.
 
 ## What it is
 
-Many people want to have a channel about AI but donâ€™t want to appear on camera. In our YouTube radar, the topic drove the most views, not who appeared. The **faceless channel with a radar** is a 5-step method and a free kit: it reads the radar of whatâ€™s trending, identifies topics where small and medium-sized channels broke through, and suggests ideas with the numbers and a faceless format for each one. You need a computer with Python and the [youtube-bombando](https://linnoff88-dev.github.io/ radar (also free). Thereâ€™s no promise of money or views: the radar shows an opportunity.
+Many people want to have a channel about AI but donâ€™t want to appear on camera. In our YouTube radar, the topic drove the most views, not who appeared. The **faceless channel with a radar** is a 5-step method and a free kit: it reads the radar of whatâ€™s trending, identifies topics where small and medium-sized channels broke through, and suggests ideas with the numbers and a faceless format for each one. You need a computer with Python and the [youtube-bombando](https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/ radar (also free). Thereâ€™s no promise of money or views: the radar shows an opportunity.
 
 ## ðŸ“– User guide
 
-Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/
+Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/
 
 ðŸŽ¬ Video (in Portuguese): https://www.youtube.com/watch?v=HqBKgxhUHak Â· Short: https://youtube.com/shorts/LQY5YGVvTHE
 
@@ -23,7 +23,7 @@ Complete guide (landing page + step-by-step instructions): **https://linnoff88-d
 Have Git and Python 3.10 or later. We use only the standard library: no pip, keys, or API calls. The kit reads a local file.
 
 ```bash
-git clone https://github.com/linnoff88-dev/canal-sem-rosto
+git clone https://github.com/linnoff88-dev/arckhe-canal-sem-rosto
 cd canal-sem-rosto
 python3 --version
 ```
@@ -48,7 +48,7 @@ python3 pautas.py
 python3 pautas.py /caminho/dados.json --saida saida --n 10 --piso-views 1000 --fator 3 --amostra 5
 ```
 
-The radar saves the file in `painel/dados.json`, inside its folder. Without a path, the kit looks in the neighboring folder (`../youtube-bombando/painel/dados.json`), in `~/projetos/youtube-bombando/painel/dados.json`, and in `~/youtube-bombando/painel/dados.json`. If it canâ€™t find it, it tells you where it looked and exits with code 2. Generate or download the data using the [radar guide](https://linnoff88-dev.github.io/ Keep real data outside the repository.
+The radar saves the file in `painel/dados.json`, inside its folder. Without a path, the kit looks in the neighboring folder (`../youtube-bombando/painel/dados.json`), in `~/projetos/youtube-bombando/painel/dados.json`, and in `~/youtube-bombando/painel/dados.json`. If it canâ€™t find it, it tells you where it looked and exits with code 2. Generate or download the data using the [radar guide](https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/ Keep real data outside the repository.
 
 ## How the filter works
 
@@ -77,7 +77,7 @@ See the [complete method](metodo/README.md) and the [YouTube rules checked on 13
 
 ## The process, from start to finish
 
-1. ðŸ§  **You:** choose a broad topic and generate/download `dados.json` in the [radar](https://linnoff88-dev.github.io/ tool.
+1. ðŸ§  **You:** choose a broad topic and generate/download `dados.json` in the [radar](https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/ tool.
 2. âš™ï¸ **Script:** run `python3 pautas.py /caminho/dados.json`. Read the numbers in `saida/pautas.md`.
 3. ðŸ§  **You:** choose a topic with at least two channels. Write a problem, a promise, and your own test in your text editor. Follow [the script guide](metodo/2-roteiro-com-gancho.md).
 4. ðŸ§  **You:** record your screen or draw a diagram, run the test, and explain it with your narration or writing. Use your screen recorder and video editor.

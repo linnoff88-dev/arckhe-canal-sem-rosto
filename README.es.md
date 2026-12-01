@@ -2,17 +2,17 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![Tu canal sin rostro](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![Tu canal sin rostro](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/
 
 > Puedes tener un canal sin mostrar tu rostro. Lo que lo hace crecer es el tema adecuado, no la cêÂ¡mara.
 
 ## QuêÂ© es
 
-Mucha gente quiere tener un canal sobre IA, pero no quiere aparecer. En nuestro radar de YouTube, lo que mêÂ¡s impulsêÂ³ las vistas fue el tema, no quiêÂ©n aparece. El **canal sin rostro con radar** es un mêÂ©todo de 5 etapas y un kit gratis: lee el radar de lo que estêÂ¡ en auge, separa los temas en los que canales pequeêÂ±os y medianos rompieron la burbuja y sugiere ideas con los nêÂºmeros y un formato sin rostro para cada una. Necesitas una computadora con Python y el radar [youtube-bombando](https://linnoff88-dev.github.io/ (tambiêÂ©n gratis). No hay promesa de dinero ni de vistas: el radar muestra una oportunidad.
+Mucha gente quiere tener un canal sobre IA, pero no quiere aparecer. En nuestro radar de YouTube, lo que mêÂ¡s impulsêÂ³ las vistas fue el tema, no quiêÂ©n aparece. El **canal sin rostro con radar** es un mêÂ©todo de 5 etapas y un kit gratis: lee el radar de lo que estêÂ¡ en auge, separa los temas en los que canales pequeêÂ±os y medianos rompieron la burbuja y sugiere ideas con los nêÂºmeros y un formato sin rostro para cada una. Necesitas una computadora con Python y el radar [youtube-bombando](https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/ (tambiêÂ©n gratis). No hay promesa de dinero ni de vistas: el radar muestra una oportunidad.
 
 ## ê°Å¸ââ GuêÂ­a de uso
 
-GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/
 
 ê°Å¸Å½Â¬ Video (en portuguêÂ©s): https://www.youtube.com/watch?v=HqBKgxhUHak êÂ· Short: https://youtube.com/shorts/LQY5YGVvTHE
 
@@ -23,7 +23,7 @@ GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/
 Ten Git y Python 3.10 o una versiêÂ³n mêÂ¡s reciente. Solo usamos la biblioteca estêÂ¡ndar: nada de pip, claves ni llamadas a API. El kit lee un archivo local.
 
 ```bash
-git clone https://github.com/linnoff88-dev/canal-sem-rosto
+git clone https://github.com/linnoff88-dev/arckhe-canal-sem-rosto
 cd canal-sem-rosto
 python3 --version
 ```
@@ -48,7 +48,7 @@ python3 pautas.py
 python3 pautas.py /caminho/dados.json --saida saida --n 10 --piso-views 1000 --fator 3 --amostra 5
 ```
 
-El radar guarda el archivo en `painel/dados.json`, dentro de su carpeta. Si no indicas una ruta, el kit busca en la carpeta contigua (`../youtube-bombando/painel/dados.json`), en `~/projetos/youtube-bombando/painel/dados.json` y en `~/youtube-bombando/painel/dados.json`. Si no lo encuentra, indica dêÂ³nde buscêÂ³ y termina con el cêÂ³digo 2. Genera o descarga los datos siguiendo la [guêÂ­a del radar](https://linnoff88-dev.github.io/ MantêÂ©n los datos reales fuera del repositorio.
+El radar guarda el archivo en `painel/dados.json`, dentro de su carpeta. Si no indicas una ruta, el kit busca en la carpeta contigua (`../youtube-bombando/painel/dados.json`), en `~/projetos/youtube-bombando/painel/dados.json` y en `~/youtube-bombando/painel/dados.json`. Si no lo encuentra, indica dêÂ³nde buscêÂ³ y termina con el cêÂ³digo 2. Genera o descarga los datos siguiendo la [guêÂ­a del radar](https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/ MantêÂ©n los datos reales fuera del repositorio.
 
 ## CêÂ³mo funciona el filtro
 
@@ -77,7 +77,7 @@ Consulta el [mêÂ©todo completo](metodo/README.md) y las [reglas de YouTube 
 
 ## El proceso, de principio a fin
 
-1. ê°Å¸Â§Â  **TêÂº:** elige un tema amplio y genera/descarga `dados.json` en la herramienta del [radar](https://linnoff88-dev.github.io/
+1. ê°Å¸Â§Â  **TêÂº:** elige un tema amplio y genera/descarga `dados.json` en la herramienta del [radar](https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/
 2. ê¢Å¡â¢ê¯Â¸Â **Script:** ejecuta `python3 pautas.py /caminho/dados.json`. Lee los nêÂºmeros en `saida/pautas.md`.
 3. ê°Å¸Â§Â  **TêÂº:** elige un tema con al menos dos canales. Escribe un problema, una promesa y una prueba propia en tu editor de texto. Sigue [el guion](metodo/2-roteiro-com-gancho.md).
 4. ê°Å¸Â§Â  **TêÂº:** graba la pantalla o dibuja un diagrama, haz la prueba y explêÂ­calo con tu narraciêÂ³n o escritura. Usa tu grabador de pantalla y editor de video.

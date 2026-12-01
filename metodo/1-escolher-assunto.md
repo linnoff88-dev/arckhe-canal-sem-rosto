@@ -1,6 +1,6 @@
 ï»¿# 1. Escolher o assunto
 
-**O que fazer:** abra o [kit youtube-bombando](https://linnoff88-dev.github.io/ escolha seus nichos e gere ou baixe `dados.json`. Salve os dados reais fora deste repositêÂ³rio.
+**O que fazer:** abra o [kit youtube-bombando](https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/ escolha seus nichos e gere ou baixe `dados.json`. Salve os dados reais fora deste repositêÂ³rio.
 
 **Comando:**
 

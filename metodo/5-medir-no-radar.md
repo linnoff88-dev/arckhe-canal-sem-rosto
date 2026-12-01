@@ -2,7 +2,7 @@
 
 **O que fazer:** sete dias depois da publicaçêo, coloque seu próprio canal e assunto de volta no radar. Gere outra exportaçêo e compare seu vídeo com a mediana recente do próprio canal.
 
-**Ferramenta e comando:** [radar youtube-bombando](https://linnoff88-dev.github.io/ e:
+**Ferramenta e comando:** [radar youtube-bombando](https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/ e:
 
 ```bash
 python3 pautas.py /caminho/dados-novos.json --saida saida/rodada-2

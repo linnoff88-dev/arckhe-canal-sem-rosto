@@ -4,7 +4,7 @@
 
 Exemplo autoral: ê¢â¬ÅVocêÂª perde tempo repetindo a mesma tarefa? Vou montar um teste e mostrar onde a IA ajuda e onde ainda erra.ê¢â¬Â
 
-**Ferramenta:** seu editor de texto. O [kit curiosidade-viral](https://linnoff88-dev.github.io/ ajuda a pensar em gancho e explicaêÂ§êÂ£o visual. Adapte a estrutura ao seu assunto; nêÂ£o copie roteiros.
+**Ferramenta:** seu editor de texto. O [kit curiosidade-viral](https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/ ajuda a pensar em gancho e explicaêÂ§êÂ£o visual. Adapte a estrutura ao seu assunto; nêÂ£o copie roteiros.
 
 Escreva nesta ordem:
 

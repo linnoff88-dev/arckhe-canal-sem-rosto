@@ -10,8 +10,8 @@ G = Path(__file__).resolve().parent.parent
 COMUM = [
     ('src="../assets/banner-grade.jpg"', 'src="../assets/banner-grade-{l}.jpg"'),
     ('src="../assets/banner.jpg"', 'src="../assets/banner-{l}.jpg"'),
-    ('https://linnoff88-dev.github.io/ 'https://linnoff88-dev.github.io/
-    ('https://linnoff88-dev.github.io/ 'https://linnoff88-dev.github.io/
+    ('https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/ 'https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/
+    ('https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/ 'https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/
 ]
 
 EN = [
