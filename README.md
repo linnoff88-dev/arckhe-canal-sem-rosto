@@ -1,6 +1,6 @@
 # Canal sem rosto com radar
 
-[![Seu canal sem rosto](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/guia/)
+[![Seu canal sem rosto](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -8,7 +8,7 @@
 
 ## O que é
 
-Muita gente quer ter um canal sobre IA, mas não quer aparecer. No nosso radar do YouTube, o que mais puxou as views foi o assunto, não quem aparece. O **canal sem rosto com radar** é um método em 5 etapas e um kit grátis: ele lê o radar do que está bombando, separa os assuntos em que canais pequenos e médios furaram a bolha e sugere pautas com os números e um formato sem rosto para cada uma. Você precisa de um computador com Python e do radar [youtube-bombando](https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/guia/) (também grátis). Não há promessa de dinheiro nem de views: o radar mostra uma chance.
+Muita gente quer ter um canal sobre IA, mas não quer aparecer. No nosso radar do YouTube, o que mais puxou as views foi o assunto, não quem aparece. O **canal sem rosto com radar** é um método em 5 etapas e um kit grátis: ele lê o radar do que está bombando, separa os assuntos em que canais pequenos e médios furaram a bolha e sugere pautas com os números e um formato sem rosto para cada uma. Você precisa de um computador com Python e do radar [youtube-bombando](https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/guia/index.html) (também grátis). Não há promessa de dinheiro nem de views: o radar mostra uma chance.
 
 ## 📖 Guia de uso
 
@@ -48,7 +48,7 @@ python3 pautas.py
 python3 pautas.py /caminho/dados.json --saida saida --n 10 --piso-views 1000 --fator 3 --amostra 5
 ```
 
-O radar grava o arquivo em `painel/dados.json`, dentro da pasta dele. Sem caminho, o kit procura na pasta ao lado (`../youtube-bombando/painel/dados.json`), em `~/projetos/youtube-bombando/painel/dados.json` e em `~/youtube-bombando/painel/dados.json`. Se não achar, diz onde procurou e termina com código 2. Gere ou baixe os dados pelo [guia do radar](https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/guia/). Mantenha dados reais fora do repositório.
+O radar grava o arquivo em `painel/dados.json`, dentro da pasta dele. Sem caminho, o kit procura na pasta ao lado (`../youtube-bombando/painel/dados.json`), em `~/projetos/youtube-bombando/painel/dados.json` e em `~/youtube-bombando/painel/dados.json`. Se não achar, diz onde procurou e termina com código 2. Gere ou baixe os dados pelo [guia do radar](https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/guia/index.html). Mantenha dados reais fora do repositório.
 
 ## Como o filtro funciona
 
@@ -77,7 +77,7 @@ Veja o [método completo](metodo/README.md) e as [regras do YouTube conferidas e
 
 ## O processo, do início ao fim
 
-1. 🧠 **Você:** escolha um assunto amplo e gere/baixe `dados.json` na ferramenta do [radar](https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/guia/).
+1. 🧠 **Você:** escolha um assunto amplo e gere/baixe `dados.json` na ferramenta do [radar](https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/guia/index.html).
 2. ⚙️ **Script:** execute `python3 pautas.py /caminho/dados.json`. Leia os números em `saida/pautas.md`.
 3. 🧠 **Você:** escolha uma pauta com pelo menos dois canais. Escreva uma dor, uma promessa e um teste próprio no seu editor de texto. Siga [o roteiro](metodo/2-roteiro-com-gancho.md).
 4. 🧠 **Você:** grave a tela ou desenhe um diagrama, faça o teste e explique com sua narração ou escrita. Use seu gravador de tela e editor de vídeo.
