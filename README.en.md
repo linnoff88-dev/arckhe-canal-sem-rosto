@@ -2,7 +2,7 @@
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 
-[![Your faceless channel](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/
+[![Your faceless channel](https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/guia/)](https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/
 
 > You can have a channel without showing your face. What makes it grow is the right topic, not the camera.
 

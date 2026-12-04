@@ -2,27 +2,26 @@
 
 <html lang="pt-BR">
 <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>canal-sem-rosto ê¢â¬â Seu canal pode crescer sem mostrar o rosto</title>
-<meta content="VocêÂª pode ter um canal sem mostrar o rosto. O que faz ele crescer êÂ© o assunto certo, nêÂ£o a cêÂ¢mera. Canal sem rosto com radar: kit grêÂ¡tis que tira pautas do radar do que bomba no YouTube, com os nêÂºmeros e um formato sem rosto." name="description"/>
+<title>canal-sem-rosto — Seu canal pode crescer sem mostrar o rosto</title>
+<meta content="Você pode ter um canal sem mostrar o rosto. O que faz ele crescer é o assunto certo, não a câmera. Canal sem rosto com radar: kit grátis que tira pautas do radar do que bomba no YouTube, com os números e um formato sem rosto." name="description"/>
 
 
 
-<link href="https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/" hreflang="es" rel="alternate"/>
+<link href="https://inematds.github.io/canal-sem-rosto/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/canal-sem-rosto/guia/en/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/canal-sem-rosto/guia/es/" hreflang="es" rel="alternate"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
-    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
-    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -42,8 +41,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .ARCKHÉ:hover{filter:brightness(1.15)}
+  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .inema:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -53,7 +52,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   nav .links a.sec{white-space:nowrap}
   @media(max-width:1300px){nav .links{gap:14px;font-size:.86rem}}
@@ -95,7 +94,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -113,14 +112,14 @@
   table.n{width:100%;border-collapse:collapse;font-size:.92rem;margin-top:10px}
   table.n th,table.n td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left}
   table.n th{color:var(--amb);font-family:Sora}
-  /* grêÂ¡ficos comparativos (êÂ¢mbar = agora/realidade, azul = antes/cenêÂ¡rio, hachura = projeêÂ§êÂ£o) */
+  /* gráficos comparativos (âmbar = agora/realidade, azul = antes/cenário, hachura = projeção) */
   :root{--c-now:#BF8224;--c-old:#4D8FE0}
   body.light{--c-now:#B9791D;--c-old:#2F6FC4}
-  /* relatêÂ³rios originais + grêÂ¡ficos originais + ajuste */
-  /* cenêÂ¡rio original com projeêÂ§êÂµes por cima + explicaêÂ§êÂµes */
-  /* plano de aêÂ§êÂ£o + animaêÂ§êÂ£o da janela */
+  /* relatórios originais + gráficos originais + ajuste */
+  /* cenário original com projeções por cima + explicações */
+  /* plano de ação + animação da janela */
   @keyframes spin{to{transform:rotate(360deg)}}
-  /* parte têÂ©cnica isolada embaixo */
+  /* parte técnica isolada embaixo */
   .techhead{background:var(--bg2);border-top:3px solid var(--amb);padding:58px 0 8px}
   .techhead h2{font-family:Sora;margin:.3em 0 0}
   .techzone{background:var(--bg2)}
@@ -137,183 +136,182 @@
   table.n td{vertical-align:top}
   @media(min-width:760px){.rolar{display:none}}
 </style>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
 <body>
 <nav><div class="wrap">
-<a class="brand" href="#top"><span class="emoji">ê°Å¸Å½â¢ê¯Â¸Â</span> canal-sem-rosto</a>
+<a class="brand" href="#top"><span class="emoji">🎙️</span> canal-sem-rosto</a>
 <span class="sep">|</span>
 <span class="clubpro">
-<a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">ARCKHÉ AI</a>
+<a class="inema" href="https://linnoff88-dev.github.io/arckhe-canal-sem-rosto" rel="noopener" target="_blank">ARCKHÉ AI.CLUB</a>
 <span class="sep">-</span>
-<a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">PRO</a>
+<a class="pro" href="https://linnoff88-dev.github.io/arckhe-canal-sem-rosto" rel="noopener" target="_blank">PRO</a>
 </span>
 <div class="links">
-<a class="sec" href="#video">VêÂ­deo</a>
+<a class="sec" href="#video">Vídeo</a>
 <a class="sec" href="#radar">O radar</a>
 <a class="sec" href="#pautas">Pautas</a>
-<a class="sec" href="#metodo">MêÂ©todo</a>
+<a class="sec" href="#metodo">Método</a>
 <a class="sec" href="#regras">Regras</a>
-<a class="sec" href="#tecnico">Kit (têÂ©cnico)</a>
+<a class="sec" href="#tecnico">Kit (técnico)</a>
 <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
-<button aria-label="Alternar tema" class="tgl" id="themeToggle" title="Alternar tema">ê°Å¸Åâ¢</button>
-<a class="btn" href="https://github.com/linnoff88-dev/arckhe-canal-sem-rosto" rel="noopener" target="_blank">GitHub</a>
+<button aria-label="Alternar tema" class="tgl" id="themeToggle" title="Alternar tema">🌙</button>
+<a class="btn" href="https://github.com/inematds/canal-sem-rosto" rel="noopener" target="_blank">GitHub</a>
 </div>
 </div></nav>
 <header class="hero" id="top">
 <div class="glow"></div>
 <div class="wrap">
 <div>
-<span class="chip">canal-sem-rosto êÂ· kit grêÂ¡tis êÂ· roda no seu computador</span>
+<span class="chip">canal-sem-rosto · kit grátis · roda no seu computador</span>
 <h1>Seu canal pode crescer <span class="amb">sem mostrar o rosto</span></h1>
-<p class="lead">O que faz um canal crescer êÂ© o assunto certo, nêÂ£o a cêÂ¢mera. O <strong>canal sem rosto com radar</strong> escolhe a pauta pelo que o radar mostrou (o radar êÂ© um painel grêÂ¡tis que, toda manhêÂ£, mostra os vêÂ­deos que passaram muito das views normais do prêÂ³prio canal): assuntos em que canais pequenos fizeram muitas vezes o normal deles.</p>
+<p class="lead">O que faz um canal crescer é o assunto certo, não a câmera. O <strong>canal sem rosto com radar</strong> escolhe a pauta pelo que o radar mostrou (o radar é um painel grátis que, toda manhã, mostra os vídeos que passaram muito das views normais do próprio canal): assuntos em que canais pequenos fizeram muitas vezes o normal deles.</p>
 <div class="cta">
 <a class="btn" href="#radar">Entender em 5 minutos</a>
-<a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-canal-sem-rosto" rel="noopener" target="_blank">Ver no GitHub</a>
+<a class="btn ghost" href="https://github.com/inematds/canal-sem-rosto" rel="noopener" target="_blank">Ver no GitHub</a>
 </div>
 </div>
-<figure><img alt="Seu canal sem rosto: estêÂºdio com microfone, cadeira vazia, cêÂ¢mera desligada e uma tela com grêÂ¡fico subindo e um radar dourado" src="../capa/capa.png"/></figure>
+<figure><img alt="Seu canal sem rosto: estúdio com microfone, cadeira vazia, câmera desligada e uma tela com gráfico subindo e um radar dourado" src="assets/banner.jpg"/></figure>
 </div>
 </header>
 <section class="resumo" id="resumo"><div class="wrap">
 <span class="chip">Em resumo</span>
-<p>Muita gente quer ter um canal sobre IA, mas nêÂ£o quer aparecer. A boa notêÂ­cia: no nosso radar do YouTube, o que mais puxou as views foi o assunto, nêÂ£o quem aparece. O <strong>canal sem rosto com radar</strong> êÂ© um mêÂ©todo em 5 etapas e um kit grêÂ¡tis: ele lêÂª o radar do que estêÂ¡ bombando, separa os assuntos em que canais pequenos e mêÂ©dios furaram a bolha e sugere pautas com os nêÂºmeros e um formato sem rosto para cada uma. VocêÂª precisa de um computador com Python e do radar <a href="https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/" rel="noopener" target="_blank">youtube-bombando</a> (tambêÂ©m grêÂ¡tis). NêÂ£o hêÂ¡ promessa de dinheiro nem de views: o radar mostra uma chance.</p>
-<figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="Canal sem rosto com radar: radar do que bomba, pautas com nêÂºmeros, roteiro com gancho, produêÂ§êÂ£o sem rosto, regras do YouTube conferidas, medir e ajustar" loading="lazy" src="assets/../capa/capa.png" style="width:100%;display:block"/></figure>
+<p>Muita gente quer ter um canal sobre IA, mas não quer aparecer. A boa notícia: no nosso radar do YouTube, o que mais puxou as views foi o assunto, não quem aparece. O <strong>canal sem rosto com radar</strong> é um método em 5 etapas e um kit grátis: ele lê o radar do que está bombando, separa os assuntos em que canais pequenos e médios furaram a bolha e sugere pautas com os números e um formato sem rosto para cada uma. Você precisa de um computador com Python e do radar <a href="https://inematds.github.io/youtube-bombando/guia/" rel="noopener" target="_blank">youtube-bombando</a> (também grátis). Não há promessa de dinheiro nem de views: o radar mostra uma chance.</p>
+<figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="Canal sem rosto com radar: radar do que bomba, pautas com números, roteiro com gancho, produção sem rosto, regras do YouTube conferidas, medir e ajustar" loading="lazy" src="assets/banner-grade.jpg" style="width:100%;display:block"/></figure>
 </div></section>
 <section id="video"><div class="wrap">
-<span class="chip">VêÂ­deo</span>
+<span class="chip">Vídeo</span>
 <h2>Entenda em <span class="amb">3 minutos</span></h2>
 <div style="position:relative;padding-top:56.25%;border-radius:16px;overflow:hidden;border:1px solid var(--line)"><iframe src="https://www.youtube.com/embed/HqBKgxhUHak" title="Seu canal pode crescer sem mostrar o rosto" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
-<p class="sub" style="margin-top:14px">No celular? Veja a <a href="https://youtube.com/shorts/LQY5YGVvTHE" target="_blank" rel="noopener">versêÂ£o vertical (Short)</a>.</p>
+<p class="sub" style="margin-top:14px">No celular? Veja a <a href="https://youtube.com/shorts/LQY5YGVvTHE" target="_blank" rel="noopener">versão vertical (Short)</a>.</p>
 </div></section>
 <section id="radar"><div class="wrap">
 <span class="chip">O que o radar mostrou</span>
 <h2>O assunto puxou mais que <span class="amb">a cara</span></h2>
-<p class="sub">Rodada de 12/11/2026 do nosso radar: 320 vêÂ­deos recentes em 7 assuntos de IA. Para cada vêÂ­deo, o radar compara as views com o normal do prêÂ³prio canal (a mediana dos êÂºltimos vêÂ­deos dele). Fez <b>3 vezes ou mais</b> o normal? EntêÂ£o o assunto furou a bolha do canal. Canal <b>pequeno</b> = menos de 10 mil inscritos; <b>mêÂ©dio</b> = de 10 mil a 500 mil; acima disso, grande.</p>
+<p class="sub">Rodada de 12/11/2026 do nosso radar: 320 vídeos recentes em 7 assuntos de IA. Para cada vídeo, o radar compara as views com o normal do próprio canal (a mediana dos últimos vídeos dele). Fez <b>3 vezes ou mais</b> o normal? Então o assunto furou a bolha do canal. Canal <b>pequeno</b> = menos de 10 mil inscritos; <b>médio</b> = de 10 mil a 500 mil; acima disso, grande.</p>
 <div class="grid g3">
-<div class="card"><span class="nota-big">63%</span><h3>das views em "ganhar dinheiro com IA"</h3><p>vieram de vêÂ­deos que fizeram 3êâ ou mais o normal do canal. O pêÂºblico foi atrêÂ¡s do assunto.</p></div>
-<div class="card"><span class="nota-big">50</span><h3>vêÂ­deos de canais pequenos e mêÂ©dios</h3><p>furaram a bolha pelo conteêÂºdo nesta rodada: 48% dos 105 vêÂ­deos desses canais em que o radar conseguiu medir o normal, contra 5 de 27 (19%) nos canais grandes.</p></div>
-<div class="card"><span class="nota-big">810êâ</span><h3>o normal do canal</h3><p>foi o maior salto da rodada, num canal pequeno, sobre um recurso novo do ChatGPT para negêÂ³cios.</p></div>
+<div class="card"><span class="nota-big">63%</span><h3>das views em "ganhar dinheiro com IA"</h3><p>vieram de vídeos que fizeram 3× ou mais o normal do canal. O público foi atrás do assunto.</p></div>
+<div class="card"><span class="nota-big">50</span><h3>vídeos de canais pequenos e médios</h3><p>furaram a bolha pelo conteúdo nesta rodada: 48% dos 105 vídeos desses canais em que o radar conseguiu medir o normal, contra 5 de 27 (19%) nos canais grandes.</p></div>
+<div class="card"><span class="nota-big">810×</span><h3>o normal do canal</h3><p>foi o maior salto da rodada, num canal pequeno, sobre um recurso novo do ChatGPT para negócios.</p></div>
 </div>
 <h3 style="margin:34px 0 6px;font-family:Sora">Quanto das views veio do assunto, por tema</h3>
-<p class="mut" style="margin:0 0 12px;font-size:.92rem">Parte das views de cada tema que veio de vêÂ­deos com 3êâ ou mais o normal do prêÂ³prio canal (categoria "ConteêÂºdo" do radar).</p>
-<div class="barras" role="img" aria-label="Ganhar dinheiro com IA 63%, ChatGPT 55,6%, vibe coding 53,9%, Claude Code 42,2%, inteligêÂªncia artificial 21,8%, agentes de IA 14,7%, n8n 0%">
+<p class="mut" style="margin:0 0 12px;font-size:.92rem">Parte das views de cada tema que veio de vídeos com 3× ou mais o normal do próprio canal (categoria "Conteúdo" do radar).</p>
+<div class="barras" role="img" aria-label="Ganhar dinheiro com IA 63%, ChatGPT 55,6%, vibe coding 53,9%, Claude Code 42,2%, inteligência artificial 21,8%, agentes de IA 14,7%, n8n 0%">
 <div class="bl"><span>ganhar dinheiro com IA</span><i style="--w:63%"></i><b>63,0%</b></div>
 <div class="bl"><span>ChatGPT</span><i style="--w:55.6%"></i><b>55,6%</b></div>
 <div class="bl"><span>vibe coding</span><i style="--w:53.9%"></i><b>53,9%</b></div>
 <div class="bl"><span>Claude Code</span><i style="--w:42.2%"></i><b>42,2%</b></div>
-<div class="bl"><span>inteligêÂªncia artificial</span><i style="--w:21.8%"></i><b>21,8%</b></div>
+<div class="bl"><span>inteligência artificial</span><i style="--w:21.8%"></i><b>21,8%</b></div>
 <div class="bl"><span>agentes de IA</span><i style="--w:14.7%"></i><b>14,7%</b></div>
-<div class="bl"><span>n8n automaêÂ§êÂ£o</span><i style="--w:0.6%"></i><b>0%</b></div>
+<div class="bl"><span>n8n automação</span><i style="--w:0.6%"></i><b>0%</b></div>
 </div>
-<h3 style="margin:34px 0 6px;font-family:Sora">DuraêÂ§êÂ£o: o curto e o muito longo foram mais longe</h3>
-<p class="mut" style="margin:0 0 12px;font-size:.92rem">Quantas vezes o normal do prêÂ³prio canal, por duraêÂ§êÂ£o do vêÂ­deo: o valor do meio de cada faixa (mediana), mesma rodada. Entre parêÂªnteses, quantos vêÂ­deos.</p>
+<h3 style="margin:34px 0 6px;font-family:Sora">Duração: o curto e o muito longo foram mais longe</h3>
+<p class="mut" style="margin:0 0 12px;font-size:.92rem">Quantas vezes o normal do próprio canal, por duração do vídeo: o valor do meio de cada faixa (mediana), mesma rodada. Entre parênteses, quantos vídeos.</p>
 <div class="barras" role="img" aria-label="Menos de 8 minutos 5,7 vezes; mais de 60 minutos 4,2 vezes; 8 a 20 minutos 1,8 vez; 20 a 60 minutos 1,0 vez">
-<div class="bl"><span>atêÂ© 8 min (20)</span><i style="--w:100%"></i><b>5,7êâ</b></div>
-<div class="bl"><span>mais de 60 min (33)</span><i style="--w:73.7%"></i><b>4,2êâ</b></div>
-<div class="bl"><span>8 a 20 min (48)</span><i style="--w:31.6%"></i><b>1,8êâ</b></div>
-<div class="bl"><span>20 a 60 min (31)</span><i style="--w:17.5%"></i><b>1,0êâ</b></div>
+<div class="bl"><span>até 8 min (20)</span><i style="--w:100%"></i><b>5,7×</b></div>
+<div class="bl"><span>mais de 60 min (33)</span><i style="--w:73.7%"></i><b>4,2×</b></div>
+<div class="bl"><span>8 a 20 min (48)</span><i style="--w:31.6%"></i><b>1,8×</b></div>
+<div class="bl"><span>20 a 60 min (31)</span><i style="--w:17.5%"></i><b>1,0×</b></div>
 </div>
-<div class="radar"><b>Como ler:</b> isto êÂ© um retrato de uma semana, nêÂ£o uma lei. O radar mostra um sinal (o assunto puxou), nêÂ£o prova a causa. Por isso o mêÂ©todo termina medindo de novo o seu prêÂ³prio vêÂ­deo no radar.</div>
+<div class="radar"><b>Como ler:</b> isto é um retrato de uma semana, não uma lei. O radar mostra um sinal (o assunto puxou), não prova a causa. Por isso o método termina medindo de novo o seu próprio vídeo no radar.</div>
 </div></section>
 <section id="pautas"><div class="wrap">
 <span class="chip">Pautas</span>
 <h2>As pautas que o kit tirou <span class="amb">desta rodada</span></h2>
-<p class="sub">SaêÂ­da real do kit sobre o radar de 12/11/2026. SêÂ³ entra assunto em que <b>pelo menos 2 canais pequenos ou mêÂ©dios diferentes</b> fizeram 3êâ ou mais o normal deles, com 1.000 views ou mais. Nenhum nome de canal ou de vêÂ­deo sai na saêÂ­da: sêÂ³ o assunto e os nêÂºmeros (aqui com os rêÂ³tulos dos temas e dos formatos resumidos).</p>
-<p class="mut rolar" style="font-size:.85rem;margin:0 0 6px">ê¢â Â arraste a tabela para o lado para ver o formato sem rosto ê¢â â</p>
+<p class="sub">Saída real do kit sobre o radar de 12/11/2026. Só entra assunto em que <b>pelo menos 2 canais pequenos ou médios diferentes</b> fizeram 3× ou mais o normal deles, com 1.000 views ou mais. Nenhum nome de canal ou de vídeo sai na saída: só o assunto e os números (aqui com os rótulos dos temas e dos formatos resumidos).</p>
+<p class="mut rolar" style="font-size:.85rem;margin:0 0 6px">← arraste a tabela para o lado para ver o formato sem rosto →</p>
 <div style="overflow-x:auto">
 <table class="n" style="min-width:680px">
-<tr><th>#</th><th>Assunto</th><th>Canais</th><th>Quantas vezes o normal (mediana)</th><th>DuraêÂ§êÂ£o mais comum</th><th>Formato sem rosto</th></tr>
-<tr><td>1</td><td>curso ou guia completo do zero, em Claude Code</td><td>4</td><td>27,3êâ</td><td>20ê¢â¬â60 min</td><td>tela gravada com a sua narraêÂ§êÂ£o, um projeto em etapas</td></tr>
-<tr><td>2</td><td>Claude Code (vêÂ¡rios temas)</td><td>3</td><td>11,3êâ</td><td>8ê¢â¬â20 min</td><td>quadro ou diagrama animado com a sua voz, um caso do comeêÂ§o ao fim</td></tr>
-<tr><td>3</td><td>automaêÂ§êÂ£o e agentes, em agentes de IA</td><td>3</td><td>4,9êâ</td><td>20ê¢â¬â60 min</td><td>tela gravada com a sua narraêÂ§êÂ£o, um projeto em etapas</td></tr>
-<tr><td>4</td><td>negêÂ³cio, em ChatGPT</td><td>2</td><td>412,1êâ</td><td>atêÂ© 8 min</td><td>quadro animado com a sua voz, uma dêÂºvida resolvida com demonstraêÂ§êÂ£o</td></tr>
-<tr><td>5</td><td>opiniêÂ£o e tendêÂªncia do setor, em IA</td><td>2</td><td>57,8êâ</td><td>8ê¢â¬â20 min</td><td>quadro ou diagrama animado com a sua voz, um caso do comeêÂ§o ao fim</td></tr>
-<tr><td>6</td><td>diêÂ¡rio de construêÂ§êÂ£o (sêÂ©rie de dias), em vibe coding</td><td>2</td><td>28,7êâ</td><td>mais de 60 min</td><td>quadro ou diagrama animado com a sua voz, em capêÂ­tulos</td></tr>
-<tr><td>7</td><td>imagem, êÂ¡udio e vêÂ­deo, em ChatGPT</td><td>2</td><td>16,2êâ</td><td>8ê¢â¬â20 min</td><td>quadro ou diagrama animado com a sua voz, um caso do comeêÂ§o ao fim</td></tr>
-<tr><td>8</td><td>ganhar dinheiro e negêÂ³cio, em ganhar dinheiro com IA</td><td>2</td><td>15,5êâ</td><td>20ê¢â¬â60 min</td><td>quadro animado com a sua voz, um projeto em etapas</td></tr>
-<tr><td>9</td><td>recurso novo, em agentes de IA</td><td>2</td><td>3,7êâ</td><td>8ê¢â¬â20 min</td><td>notêÂ­cia comentada com a sua opiniêÂ£o e um teste seu</td></tr>
-<tr><td>10</td><td>ferramentas, skills e plugins grêÂ¡tis, em Claude Code</td><td>2</td><td>3,4êâ</td><td>8ê¢â¬â20 min</td><td>quadro ou diagrama animado com a sua voz, um caso do comeêÂ§o ao fim</td></tr>
+<tr><th>#</th><th>Assunto</th><th>Canais</th><th>Quantas vezes o normal (mediana)</th><th>Duração mais comum</th><th>Formato sem rosto</th></tr>
+<tr><td>1</td><td>curso ou guia completo do zero, em Claude Code</td><td>4</td><td>27,3×</td><td>20–60 min</td><td>tela gravada com a sua narração, um projeto em etapas</td></tr>
+<tr><td>2</td><td>Claude Code (vários temas)</td><td>3</td><td>11,3×</td><td>8–20 min</td><td>quadro ou diagrama animado com a sua voz, um caso do começo ao fim</td></tr>
+<tr><td>3</td><td>automação e agentes, em agentes de IA</td><td>3</td><td>4,9×</td><td>20–60 min</td><td>tela gravada com a sua narração, um projeto em etapas</td></tr>
+<tr><td>4</td><td>negócio, em ChatGPT</td><td>2</td><td>412,1×</td><td>até 8 min</td><td>quadro animado com a sua voz, uma dúvida resolvida com demonstração</td></tr>
+<tr><td>5</td><td>opinião e tendência do setor, em IA</td><td>2</td><td>57,8×</td><td>8–20 min</td><td>quadro ou diagrama animado com a sua voz, um caso do começo ao fim</td></tr>
+<tr><td>6</td><td>diário de construção (série de dias), em vibe coding</td><td>2</td><td>28,7×</td><td>mais de 60 min</td><td>quadro ou diagrama animado com a sua voz, em capítulos</td></tr>
+<tr><td>7</td><td>imagem, áudio e vídeo, em ChatGPT</td><td>2</td><td>16,2×</td><td>8–20 min</td><td>quadro ou diagrama animado com a sua voz, um caso do começo ao fim</td></tr>
+<tr><td>8</td><td>ganhar dinheiro e negócio, em ganhar dinheiro com IA</td><td>2</td><td>15,5×</td><td>20–60 min</td><td>quadro animado com a sua voz, um projeto em etapas</td></tr>
+<tr><td>9</td><td>recurso novo, em agentes de IA</td><td>2</td><td>3,7×</td><td>8–20 min</td><td>notícia comentada com a sua opinião e um teste seu</td></tr>
+<tr><td>10</td><td>ferramentas, skills e plugins grátis, em Claude Code</td><td>2</td><td>3,4×</td><td>8–20 min</td><td>quadro ou diagrama animado com a sua voz, um caso do começo ao fim</td></tr>
 </table>
 </div>
-<div class="radar"><b>Fora do mêÂ©todo:</b> vêÂ­deos de humor e reaêÂ§êÂ£o (4 canais, 56,6êâ o normal) e palestras ou entrevistas gravadas (3 canais, 30,2êâ) tambêÂ©m furaram a bolha, mas dependem de quem aparece ou de quem fala. O kit os lista êÂ  parte e nêÂ£o os sugere como pauta sem rosto.</div>
-<p class="mut" style="margin-top:16px">Os nêÂºmeros mudam a cada rodada. Para tirar as pautas de hoje no seu assunto, <a href="#guia">veja como usar ê¢â â</a>.</p>
+<div class="radar"><b>Fora do método:</b> vídeos de humor e reação (4 canais, 56,6× o normal) e palestras ou entrevistas gravadas (3 canais, 30,2×) também furaram a bolha, mas dependem de quem aparece ou de quem fala. O kit os lista à parte e não os sugere como pauta sem rosto.</div>
+<p class="mut" style="margin-top:16px">Os números mudam a cada rodada. Para tirar as pautas de hoje no seu assunto, <a href="#guia">veja como usar ↓</a>.</p>
 </div></section>
 <section id="metodo"><div class="wrap">
-<span class="chip">MêÂ©todo</span>
+<span class="chip">Método</span>
 <h2>Canal sem rosto com radar, <span class="amb">em 5 etapas</span></h2>
-<p class="sub">Do assunto ao vêÂ­deo publicado, e de volta ao radar para ver se deu certo.</p>
-<div class="step"><div class="b">1</div><div><h3>Escolha o assunto pelo radar</h3><p>Rode o radar do que bomba no seu assunto e peêÂ§a ao kit as pautas. Assunto bom êÂ© aquele em que canal pequeno fez muitas vezes o normal dele: o pêÂºblico foi atrêÂ¡s do tema, nêÂ£o do nome.</p></div></div>
-<div class="step"><div class="b">2</div><div><h3>Escreva o roteiro com gancho</h3><p>Nos primeiros 15 segundos, a dor ou o desejo de quem assiste, em "vocêÂª". Uma ideia por vêÂ­deo. O kit <a href="https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/" rel="noopener" target="_blank">curiosidade-viral</a> ajuda a achar o gancho.</p></div></div>
-<div class="step"><div class="b">3</div><div><h3>Produza sem rosto, com autoria</h3><p>Tela gravada com a sua narraêÂ§êÂ£o, quadro ou diagrama animado, teste real comentado. NêÂ£o aparecer êÂ© opcional; pensar, testar e explicar nêÂ£o sêÂ£o.</p></div></div>
-<div class="step"><div class="b">4</div><div><h3>Publique pela promessa</h3><p>TêÂ­tulo e capa dizem o que a pessoa ganha. A duraêÂ§êÂ£o segue o que o radar mostrou no seu assunto. Publique no ritmo que vocêÂª aguenta manter.</p></div></div>
-<div class="step"><div class="b">5</div><div><h3>MeêÂ§a no radar de novo</h3><p>Sete dias depois, compare o seu vêÂ­deo com o normal do seu canal. Furou? Mantenha o assunto. NêÂ£o furou? Troque a pauta, nêÂ£o a cêÂ¢mera.</p></div></div>
+<p class="sub">Do assunto ao vídeo publicado, e de volta ao radar para ver se deu certo.</p>
+<div class="step"><div class="b">1</div><div><h3>Escolha o assunto pelo radar</h3><p>Rode o radar do que bomba no seu assunto e peça ao kit as pautas. Assunto bom é aquele em que canal pequeno fez muitas vezes o normal dele: o público foi atrás do tema, não do nome.</p></div></div>
+<div class="step"><div class="b">2</div><div><h3>Escreva o roteiro com gancho</h3><p>Nos primeiros 15 segundos, a dor ou o desejo de quem assiste, em "você". Uma ideia por vídeo. O kit <a href="https://inematds.github.io/curiosidade-viral/guia/" rel="noopener" target="_blank">curiosidade-viral</a> ajuda a achar o gancho.</p></div></div>
+<div class="step"><div class="b">3</div><div><h3>Produza sem rosto, com autoria</h3><p>Tela gravada com a sua narração, quadro ou diagrama animado, teste real comentado. Não aparecer é opcional; pensar, testar e explicar não são.</p></div></div>
+<div class="step"><div class="b">4</div><div><h3>Publique pela promessa</h3><p>Título e capa dizem o que a pessoa ganha. A duração segue o que o radar mostrou no seu assunto. Publique no ritmo que você aguenta manter.</p></div></div>
+<div class="step"><div class="b">5</div><div><h3>Meça no radar de novo</h3><p>Sete dias depois, compare o seu vídeo com o normal do seu canal. Furou? Mantenha o assunto. Não furou? Troque a pauta, não a câmera.</p></div></div>
 </div></section>
 <section id="regras"><div class="wrap">
 <span class="chip">Regras do YouTube</span>
-<h2>Sem rosto <span class="amb">nêÂ£o êÂ© sem autoria</span></h2>
-<p class="sub">Conferido em 13/11/2026 nas pêÂ¡ginas oficiais de ajuda do YouTube. Isto muda: confira sempre na fonte antes de decidir.</p>
+<h2>Sem rosto <span class="amb">não é sem autoria</span></h2>
+<p class="sub">Conferido em 13/11/2026 nas páginas oficiais de ajuda do YouTube. Isto muda: confira sempre na fonte antes de decidir.</p>
 <div class="grid g3">
-<div class="card"><h3>Para entrar no programa de parcerias, hoje</h3><p>1.000 inscritos e 4.000 horas de exibiêÂ§êÂ£o pêÂºblicas nos êÂºltimos 12 meses, ou 1.000 inscritos e 10 milhêÂµes de views de Shorts em 90 dias. <a href="https://support.google.com/youtube/answer/72851" rel="noopener" target="_blank">Fonte</a></p></div>
-<div class="card"><h3>A partir de 1êÂº/02/2027, para canais novos</h3><p>1.000 inscritos e 8.000 horas em 365 dias, ou 20 milhêÂµes de views de Shorts em 90 dias. Quem jêÂ¡ estêÂ¡ no programa nêÂ£o muda. Recursos de fêÂ£ continuam com 500 inscritos e 3.000 horas no êÂºltimo ano, ou 3 milhêÂµes de views de Shorts em 90 dias. <a href="https://support.google.com/youtube/answer/12843009" rel="noopener" target="_blank">Fonte</a></p></div>
-<div class="card"><h3>O que nêÂ£o monetiza</h3><p>ConteêÂºdo de molde e repetitivo: slideshow de imagens ou texto rolando sem narraêÂ§êÂ£o, conteêÂºdo de IA genêÂ©rico produzido em massa sem a visêÂ£o do criador, leitura de texto de site ou notêÂ­cia que vocêÂª nêÂ£o criou. <a href="https://support.google.com/youtube/answer/1311392" rel="noopener" target="_blank">Fonte</a></p></div>
+<div class="card"><h3>Para entrar no programa de parcerias, hoje</h3><p>1.000 inscritos e 4.000 horas de exibição públicas nos últimos 12 meses, ou 1.000 inscritos e 10 milhões de views de Shorts em 90 dias. <a href="https://support.google.com/youtube/answer/72851" rel="noopener" target="_blank">Fonte</a></p></div>
+<div class="card"><h3>A partir de 1º/02/2027, para canais novos</h3><p>1.000 inscritos e 8.000 horas em 365 dias, ou 20 milhões de views de Shorts em 90 dias. Quem já está no programa não muda. Recursos de fã continuam com 500 inscritos e 3.000 horas no último ano, ou 3 milhões de views de Shorts em 90 dias. <a href="https://support.google.com/youtube/answer/12843009" rel="noopener" target="_blank">Fonte</a></p></div>
+<div class="card"><h3>O que não monetiza</h3><p>Conteúdo de molde e repetitivo: slideshow de imagens ou texto rolando sem narração, conteúdo de IA genérico produzido em massa sem a visão do criador, leitura de texto de site ou notícia que você não criou. <a href="https://support.google.com/youtube/answer/1311392" rel="noopener" target="_blank">Fonte</a></p></div>
 </div>
-<div class="radar"><b>Por isso o kit nunca sugere</b> slideshow, texto rolando, leitura de notêÂ­cia ou sêÂ©rie de vêÂ­deos de IA no mesmo molde. Todo formato sugerido tem a sua voz, o seu teste ou a sua explicaêÂ§êÂ£o.</div>
+<div class="radar"><b>Por isso o kit nunca sugere</b> slideshow, texto rolando, leitura de notícia ou série de vídeos de IA no mesmo molde. Todo formato sugerido tem a sua voz, o seu teste ou a sua explicação.</div>
 </div></section>
 <section id="kits"><div class="wrap">
-<span class="chip">Kits irmêÂ£os</span>
+<span class="chip">Kits irmãos</span>
 <h2>Do radar ao <span class="amb">roteiro</span></h2>
-<p class="sub">TrêÂªs kits grêÂ¡tis do ARCKHÉ que se completam.</p>
+<p class="sub">Três kits grátis do ARCKHÉ AI que se completam.</p>
 <div class="grid g3">
-<a class="card" href="https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/" rel="noopener" target="_blank"><h3>youtube-bombando</h3><p>O radar: toda manhêÂ£, o que estêÂ¡ bombando no seu assunto, e por quêÂª.</p></a>
-<div class="card"><h3>canal-sem-rosto (este)</h3><p>Transforma o radar em pautas sem rosto, com os nêÂºmeros e o formato.</p></div>
-<a class="card" href="https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/" rel="noopener" target="_blank"><h3>curiosidade-viral</h3><p>Ajuda a escrever o gancho que faz a pessoa ficar.</p></a>
+<a class="card" href="https://inematds.github.io/youtube-bombando/guia/" rel="noopener" target="_blank"><h3>youtube-bombando</h3><p>O radar: toda manhã, o que está bombando no seu assunto, e por quê.</p></a>
+<div class="card"><h3>canal-sem-rosto (este)</h3><p>Transforma o radar em pautas sem rosto, com os números e o formato.</p></div>
+<a class="card" href="https://inematds.github.io/curiosidade-viral/guia/" rel="noopener" target="_blank"><h3>curiosidade-viral</h3><p>Ajuda a escrever o gancho que faz a pessoa ficar.</p></a>
 </div>
 </div></section>
 <div class="techhead" id="tecnico"><div class="wrap">
-<span class="chip">Parte têÂ©cnica</span>
-<h2>O kit: <span class="amb">para quem quer as pautas do prêÂ³prio assunto</span></h2>
-<p class="sub">Daqui para baixo êÂ© a parte têÂ©cnica: baixar, rodar e ler as pautas. VocêÂª <strong>nêÂ£o precisa</strong> desta parte para entender o que estêÂ¡ acima.</p>
+<span class="chip">Parte técnica</span>
+<h2>O kit: <span class="amb">para quem quer as pautas do próprio assunto</span></h2>
+<p class="sub">Daqui para baixo é a parte técnica: baixar, rodar e ler as pautas. Você <strong>não precisa</strong> desta parte para entender o que está acima.</p>
 </div></div>
 <div class="techzone">
 <section id="oque"><div class="wrap">
-<span class="chip">O que êÂ©</span>
-<h2>Dois scripts <span class="amb">e um mêÂ©todo</span></h2>
+<span class="chip">O que é</span>
+<h2>Dois scripts <span class="amb">e um método</span></h2>
 <div class="grid g3">
-<div class="card"><h3>pautas.py</h3><p>LêÂª o arquivo do radar (<code>dados.json</code>) e grava <code>saida/pautas.md</code> e <code>saida/pautas.json</code>: atêÂ© 10 pautas, os sinais fracos (assunto que furou a bolha em um canal sêÂ³) e o que fica fora do mêÂ©todo.</p></div>
-<div class="card"><h3>checa_sem_fonte.py</h3><p>Procura nome de canal, têÂ­tulo ou id de vêÂ­deo de terceiro no seu roteiro ou na sua saêÂ­da antes de publicar.</p></div>
+<div class="card"><h3>pautas.py</h3><p>Lê o arquivo do radar (<code>dados.json</code>) e grava <code>saida/pautas.md</code> e <code>saida/pautas.json</code>: até 10 pautas, os sinais fracos (assunto que furou a bolha em um canal só) e o que fica fora do método.</p></div>
+<div class="card"><h3>checa_sem_fonte.py</h3><p>Procura nome de canal, título ou id de vídeo de terceiro no seu roteiro ou na sua saída antes de publicar.</p></div>
 <div class="card"><h3>metodo/</h3><p>As 5 etapas, uma por arquivo, e as regras do YouTube conferidas na fonte, com data.</p></div>
 </div>
 </div></section>
 <section id="fluxo"><div class="wrap">
 <span class="chip">Como funciona</span>
-<h2>Do radar êÂ  <span class="amb">pauta</span></h2>
+<h2>Do radar à <span class="amb">pauta</span></h2>
 <div class="flow">
-<span>dados.json do radar</span><span class="arr">ê¢â â</span>
-<span>sêÂ³ conteêÂºdo, canal pequeno ou mêÂ©dio, 3êâ ou mais</span><span class="arr">ê¢â â</span>
-<span>tema do têÂ­tulo (temas.json)</span><span class="arr">ê¢â â</span>
-<span>agrupa por tema e assunto</span><span class="arr">ê¢â â</span>
-<span>2+ canais diferentes</span><span class="arr">ê¢â â</span>
+<span>dados.json do radar</span><span class="arr">→</span>
+<span>só conteúdo, canal pequeno ou médio, 3× ou mais</span><span class="arr">→</span>
+<span>tema do título (temas.json)</span><span class="arr">→</span>
+<span>agrupa por tema e assunto</span><span class="arr">→</span>
+<span>2+ canais diferentes</span><span class="arr">→</span>
 <span>pautas.md + pautas.json</span>
 </div>
-<p class="sub" style="margin-top:18px">O têÂ­tulo de cada vêÂ­deo serve sêÂ³ para achar o tema (curso completo, comparaêÂ§êÂ£o, novidade, negêÂ³cio, etc.) e nunca aparece na saêÂ­da. Ordem: mais canais diferentes, depois maior mediana, depois mais views. Se menos de 10 assuntos passarem, o kit diz quantos passaram e nêÂ£o completa com sinais fracos. Os temas ficam em <code>temas.json</code> e vocêÂª pode editar.</p>
+<p class="sub" style="margin-top:18px">O título de cada vídeo serve só para achar o tema (curso completo, comparação, novidade, negócio, etc.) e nunca aparece na saída. Ordem: mais canais diferentes, depois maior mediana, depois mais views. Se menos de 10 assuntos passarem, o kit diz quantos passaram e não completa com sinais fracos. Os temas ficam em <code>temas.json</code> e você pode editar.</p>
 </div></section>
 <section id="pre"><div class="wrap">
-<span class="chip">PrêÂ©-requisitos</span>
-<h2>O que vocêÂª precisa</h2>
+<span class="chip">Pré-requisitos</span>
+<h2>O que você precisa</h2>
 <div class="grid g3">
-<div class="card"><h3>Python 3.10 ou mais novo</h3><p>SêÂ³ a biblioteca padrêÂ£o, nada para instalar com pip. Testado no Linux; no Windows o comando costuma ser <code>python</code> ou <code>py</code> no lugar de <code>python3</code>. Confira:</p><pre><span class="k">python3 --version</span></pre></div>
-<div class="card"><h3>git (ou o ZIP)</h3><p>Para baixar o kit. Sem git, use "Code ê¢â â Download ZIP" na <a href="https://github.com/linnoff88-dev/arckhe-canal-sem-rosto" rel="noopener" target="_blank">pêÂ¡gina do GitHub</a> e descompacte ao lado da pasta do radar.</p><p style="margin:0 0 8px">Na mesma pasta onde estêÂ¡ o radar (para as duas pastas ficarem lado a lado):</p><pre><span class="k">git clone https://github.com/linnoff88-dev/arckhe-canal-sem-rosto</span>
+<div class="card"><h3>Python 3.10 ou mais novo</h3><p>Só a biblioteca padrão, nada para instalar com pip. Testado no Linux; no Windows o comando costuma ser <code>python</code> ou <code>py</code> no lugar de <code>python3</code>. Confira:</p><pre><span class="k">python3 --version</span></pre></div>
+<div class="card"><h3>git (ou o ZIP)</h3><p>Para baixar o kit. Sem git, use "Code → Download ZIP" na <a href="https://github.com/inematds/canal-sem-rosto" rel="noopener" target="_blank">página do GitHub</a> e descompacte ao lado da pasta do radar.</p><p style="margin:0 0 8px">Na mesma pasta onde está o radar (para as duas pastas ficarem lado a lado):</p><pre><span class="k">git clone https://github.com/inematds/canal-sem-rosto</span>
 <span class="k">cd canal-sem-rosto</span></pre></div>
-<div class="card"><h3>O radar youtube-bombando</h3><p>êâ° ele que gera o <code>dados.json</code>. Instale pelo <a href="https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/" rel="noopener" target="_blank">guia dele</a> e troque os assuntos para o seu nicho.</p></div>
+<div class="card"><h3>O radar youtube-bombando</h3><p>É ele que gera o <code>dados.json</code>. Instale pelo <a href="https://inematds.github.io/youtube-bombando/guia/" rel="noopener" target="_blank">guia dele</a> e troque os assuntos para o seu nicho.</p></div>
 </div>
 </div></section>
 <section id="guia"><div class="wrap">
-<span class="chip">Guia de uso êÂ· passo a passo</span>
+<span class="chip">Guia de uso · passo a passo</span>
 <h2>Em <span class="amb">5 minutos</span></h2>
 <div class="step"><div class="b">1</div><div>
 <h3>Veja no exemplo</h3>
-<p>O repositêÂ³rio traz um radar inventado, para vocêÂª ver a saêÂ­da antes de ter o seu:</p>
+<p>O repositório traz um radar inventado, para você ver a saída antes de ter o seu:</p>
 <pre><span class="k">python3 pautas.py exemplos/dados-sintetico.json</span>
 <span class="c"># abre saida/pautas.md</span></pre>
 </div></div>
@@ -325,17 +323,17 @@
 </div></div>
 <div class="step"><div class="b">3</div><div>
 <h3>Ajuste o filtro, se quiser</h3>
-<p>PadrêÂ£o: 10 pautas, 1.000 views ou mais, 3êâ o normal do canal, pelo menos 5 vêÂ­deos na mêÂ©dia do canal.</p>
+<p>Padrão: 10 pautas, 1.000 views ou mais, 3× o normal do canal, pelo menos 5 vídeos na média do canal.</p>
 <pre><span class="k">python3 pautas.py --n 5 --piso-views 5000 --fator 4</span></pre>
 </div></div>
 <div class="step"><div class="b">4</div><div>
-<h3>Estude os vêÂ­deos (sêÂ³ para vocêÂª)</h3>
-<p>Com <code>--detalhes</code>, o kit grava tambêÂ©m <code>saida/detalhes-PRIVADO.md</code> com têÂ­tulos e canais de cada pauta, para vocêÂª estudar. NêÂ£o publique esse arquivo.</p>
+<h3>Estude os vídeos (só para você)</h3>
+<p>Com <code>--detalhes</code>, o kit grava também <code>saida/detalhes-PRIVADO.md</code> com títulos e canais de cada pauta, para você estudar. Não publique esse arquivo.</p>
 <pre><span class="k">python3 pautas.py --detalhes</span></pre>
 </div></div>
 <div class="step"><div class="b">5</div><div>
 <h3>Confira o roteiro antes de publicar</h3>
-<p>Salve o seu roteiro num arquivo de texto (ex.: <code>roteiro.txt</code>). O conferidor procura nele o nome exato de cada canal, o têÂ­tulo inteiro de cada vêÂ­deo e os ids do radar (pedaêÂ§o de têÂ­tulo nêÂ£o êÂ© achado: releia vocêÂª tambêÂ©m). Se achar, mostra o arquivo, a linha e o nome mascarado (ex.: <code>roteiro.txt:3:U***I</code>) e sai com cêÂ³digo 1: tire o nome e rode de novo.</p>
+<p>Salve o seu roteiro num arquivo de texto (ex.: <code>roteiro.txt</code>). O conferidor procura nele o nome exato de cada canal, o título inteiro de cada vídeo e os ids do radar (pedaço de título não é achado: releia você também). Se achar, mostra o arquivo, a linha e o nome mascarado (ex.: <code>roteiro.txt:3:U***I</code>) e sai com código 1: tire o nome e rode de novo.</p>
 <pre><span class="k">python3 checa_sem_fonte.py ../youtube-bombando/painel/dados.json roteiro.txt</span>
 <span class="c"># "nenhuma fonte de terceiro encontrada" = pode seguir</span></pre>
 </div></div>
@@ -346,38 +344,38 @@
 </div></section>
 <section id="exemplos"><div class="wrap">
 <span class="chip">Exemplos</span>
-<h2>O que vem <span class="amb">no repositêÂ³rio</span></h2>
+<h2>O que vem <span class="amb">no repositório</span></h2>
 <table class="n">
-<tr><th>Arquivo</th><th>O que êÂ©</th></tr>
-<tr><td><code>exemplos/dados-sintetico.json</code></td><td>radar inventado, com canais e têÂ­tulos fictêÂ­cios, cobrindo os casos difêÂ­ceis (sem porte, sem duraêÂ§êÂ£o, humor, canal grande)</td></tr>
-<tr><td><code>exemplos/pautas-exemplo.md</code></td><td>a saêÂ­da do kit sobre esse radar inventado</td></tr>
-<tr><td><code>metodo/regras-youtube.md</code></td><td>as regras do programa de parcerias e de conteêÂºdo repetitivo, com as fontes oficiais e a data da conferêÂªncia</td></tr>
+<tr><th>Arquivo</th><th>O que é</th></tr>
+<tr><td><code>exemplos/dados-sintetico.json</code></td><td>radar inventado, com canais e títulos fictícios, cobrindo os casos difíceis (sem porte, sem duração, humor, canal grande)</td></tr>
+<tr><td><code>exemplos/pautas-exemplo.md</code></td><td>a saída do kit sobre esse radar inventado</td></tr>
+<tr><td><code>metodo/regras-youtube.md</code></td><td>as regras do programa de parcerias e de conteúdo repetitivo, com as fontes oficiais e a data da conferência</td></tr>
 </table>
 </div></section>
 <section id="roadmap"><div class="wrap">
 <span class="chip">Roadmap</span>
-<h2>PrêÂ³ximos passos</h2>
-<div class="phase"><div class="tag">Hoje</div><div class="d"><strong>Pautas, checagem e mêÂ©todo</strong><span>17 temas editêÂ¡veis, filtro com piso de views e de canais, 15 testes, regras do YouTube conferidas em 13/11/2026.</span></div></div>
-<div class="phase"><div class="tag">PrêÂ³ximo</div><div class="d"><strong>HistêÂ³rico de rodadas</strong><span>Comparar a mesma pauta em vêÂ¡rias rodadas do radar para ver se o assunto continua forte.</span></div></div>
-<div class="phase"><div class="tag">Depois</div><div class="d"><strong>Seu canal no radar</strong><span>Etapa 5 automêÂ¡tica: marcar os seus vêÂ­deos e mostrar quanto cada um fez do seu normal.</span></div></div>
+<h2>Próximos passos</h2>
+<div class="phase"><div class="tag">Hoje</div><div class="d"><strong>Pautas, checagem e método</strong><span>17 temas editáveis, filtro com piso de views e de canais, 15 testes, regras do YouTube conferidas em 13/11/2026.</span></div></div>
+<div class="phase"><div class="tag">Próximo</div><div class="d"><strong>Histórico de rodadas</strong><span>Comparar a mesma pauta em várias rodadas do radar para ver se o assunto continua forte.</span></div></div>
+<div class="phase"><div class="tag">Depois</div><div class="d"><strong>Seu canal no radar</strong><span>Etapa 5 automática: marcar os seus vídeos e mostrar quanto cada um fez do seu normal.</span></div></div>
 </div></section>
 </div>
 <footer>
 <div class="wrap">
-<div class="pill">Python 3.10+</div><div class="pill">sem dependêÂªncias</div><div class="pill">sem API</div><div class="pill">MIT</div>
-<p style="margin-top:18px">canal-sem-rosto ê¢â¬â canal sem rosto com radar êÂ·
-      <a href="https://github.com/linnoff88-dev/arckhe-canal-sem-rosto">linnoff88-dev/canal-sem-rosto</a> êÂ·
-      <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
+<div class="pill">Python 3.10+</div><div class="pill">sem dependências</div><div class="pill">sem API</div><div class="pill">MIT</div>
+<p style="margin-top:18px">canal-sem-rosto — canal sem rosto com radar ·
+      <a href="https://github.com/inematds/canal-sem-rosto">linnoff88-dev/canal-sem-rosto</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-canal-sem-rosto">ARCKHÉ AI.CLUB</a></p>
 </div>
 </footer>
 <script>
   (function(){
     var KEY='canal-sem-rosto-theme';
     var b=document.body, t=document.getElementById('themeToggle');
-    if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='ê¢Ëâ¬ê¯Â¸Â'; }
+    if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='☀️'; }
     t.addEventListener('click',function(){
       var light=b.classList.toggle('light');
-      t.textContent=light?'ê¢Ëâ¬ê¯Â¸Â':'ê°Å¸Åâ¢';
+      t.textContent=light?'☀️':'🌙';
       localStorage.setItem(KEY, light?'light':'dark');
     });
   })();

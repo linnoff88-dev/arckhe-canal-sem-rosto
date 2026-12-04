@@ -1,7 +1,7 @@
 ï»¿#!/usr/bin/env python3
-"""CorreêÂ§êÂµes depois do traduz-pagina-codex.py (EN/ES): banners por idioma, nome do mêÂ©todo, frases que o
-tradutor quebrou (revisor independente, 13/11/2026), datas e decimais no EN, links dos kits irmêÂ£os no idioma.
-Uso: python3 guia/i18n/pos-traducao.py   (idempotente; falha se uma troca obrigatêÂ³ria nêÂ£o casar)"""
+"""Correções depois do traduz-pagina-codex.py (EN/ES): banners por idioma, nome do método, frases que o
+tradutor quebrou (revisor independente, 13/11/2026), datas e decimais no EN, links dos kits irmãos no idioma.
+Uso: python3 guia/i18n/pos-traducao.py   (idempotente; falha se uma troca obrigatória não casar)"""
 import re
 from pathlib import Path
 
@@ -34,34 +34,34 @@ EN = [
 ]
 ES = [
     ('anal sin mostrar el rostro con radar', 'anal sin rostro con radar'),
-    ('Los temas que el kit descartêÂ³ <span class="amb">de esta ronda</span>', 'Los temas que el kit sacêÂ³ <span class="amb">de esta ronda</span>'),
-    ('TêÂº <strong>no hace falta</strong> de esta parte para entender lo que estêÂ¡ arriba.',
-     '<strong>No necesitas</strong> esta parte para entender lo que estêÂ¡ arriba.'),
+    ('Los temas que el kit descartó <span class="amb">de esta ronda</span>', 'Los temas que el kit sacó <span class="amb">de esta ronda</span>'),
+    ('Tú <strong>no hace falta</strong> de esta parte para entender lo que está arriba.',
+     '<strong>No necesitas</strong> esta parte para entender lo que está arriba.'),
     ('saida/pautas.md</code> e <code>', 'saida/pautas.md</code> y <code>'),
-    ('êÂ¿êÂ¿Hizo', 'êÂ¿Hizo'),
-    ('. Hizo <b>3 veces o mêÂ¡s</b> lo habitual?', '. êÂ¿Hizo <b>3 veces o mêÂ¡s</b> lo habitual?'),
-    ('Ejecuta tu radar', 'EjecêÂºtalo sobre tu radar'),
+    ('¿¿Hizo', '¿Hizo'),
+    ('. Hizo <b>3 veces o más</b> lo habitual?', '. ¿Hizo <b>3 veces o más</b> lo habitual?'),
+    ('Ejecuta tu radar', 'Ejecútalo sobre tu radar'),
     ('<h2>Del radar a la <span class="amb">tema</span></h2>', '<h2>Del radar al <span class="amb">tema</span></h2>'),
-    ('Sin mostrar el rostro <span class="amb">no carece de autorêÂ­a</span>', 'Sin rostro <span class="amb">no es sin autorêÂ­a</span>'),
-    ('<span class="c"># "no se encontrêÂ³ ninguna fuente de terceros" = puedes continuar</span>',
-     '<span class="c"># "nenhuma fonte de terceiro encontrada" (ninguna fuente de terceros; el kit responde en portuguêÂ©s) = puedes continuar</span>'),
+    ('Sin mostrar el rostro <span class="amb">no carece de autoría</span>', 'Sin rostro <span class="amb">no es sin autoría</span>'),
+    ('<span class="c"># "no se encontró ninguna fuente de terceros" = puedes continuar</span>',
+     '<span class="c"># "nenhuma fonte de terceiro encontrada" (ninguna fuente de terceros; el kit responde en portugués) = puedes continuar</span>'),
 ]
 
 MESES = {'11': 'Nov', '02': 'Feb'}
 
 
 def datas_en(t):
-    t = t.replace('1êÂº/02/2027', 'Feb 1, 2027').replace('2/1/2027', 'Feb 1, 2027')
+    t = t.replace('1º/02/2027', 'Feb 1, 2027').replace('2/1/2027', 'Feb 1, 2027')
     t = re.sub(r'\b11/(1[23])/2026\b', r'Nov \1, 2026', t)
     t = re.sub(r'\b(1[23])/11/2026\b', r'Nov \1, 2026', t)
     return t
 
 
 def decimais_en(t):
-    # vêÂ­rgula decimal ê¢â â ponto fora de <pre>/<script>/<style> (27,3êâ ê¢â â 27.3êâ; 63,0% ê¢â â 63.0%)
+    # vírgula decimal → ponto fora de <pre>/<script>/<style> (27,3× → 27.3×; 63,0% → 63.0%)
     partes = re.split(r'(<pre>.*?</pre>|<script>.*?</script>|<style>.*?</style>)', t, flags=re.S)
     for i in range(0, len(partes), 2):
-        partes[i] = re.sub(r'(\d),(\d)(?=[\d]*\s?[êâ%x])', r'\1.\2', partes[i])
+        partes[i] = re.sub(r'(\d),(\d)(?=[\d]*\s?[×%x])', r'\1.\2', partes[i])
     return ''.join(partes)
 
 
@@ -75,7 +75,7 @@ for l, trocas in (('en', EN), ('es', ES)):
             t = t.replace(a, b)
         else:
             if b not in t:
-                print(f'{l}: aviso, nêÂ£o casou (conferir êÂ  mêÂ£o): {a[:70]}')
+                print(f'{l}: aviso, não casou (conferir à mão): {a[:70]}')
     if l == 'en':
         t = decimais_en(datas_en(t))
     p.write_text(t, encoding='utf-8')
