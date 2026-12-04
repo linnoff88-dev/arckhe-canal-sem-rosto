@@ -13,7 +13,7 @@ O radar mostra uma chance, sem promessa de dinheiro ou views.
 - em agentes de ia, 63,0% das views vieram de vídeos que furaram a bolha pelo conteúdo.
 - em chatgpt, 75,5% das views vieram de vídeos que furaram a bolha pelo conteúdo.
 
-## 1. comparaçêo de ferramentas/modelos em agentes de ia
+## 1. comparação de ferramentas/modelos em agentes de ia
 
 4 vídeos de 4 canais pequenos/médios fizeram 7,5× (mediana) o normal do próprio canal; faixa mais comum: curto (< 8 min).
 
@@ -21,11 +21,11 @@ O radar mostra uma chance, sem promessa de dinheiro ou views.
 | --- | --- | --- | --- | --- |
 | 4 | 4 | 9,0× | 19.000 | 29,5 |
 
-**Formato:** comparaçêo lado a lado com teste real na tela e a sua conclusêo; resolva uma dúvida com uma demonstraçêo.
+**Formato:** comparação lado a lado com teste real na tela e a sua conclusão; resolva uma dúvida com uma demonstração.
 
-**Cuidado:** O YouTube nêo monetiza conteúdo repetitivo ou de molde sem contribuiçêo original; mostre seu teste e sua análise.
+**Cuidado:** O YouTube não monetiza conteúdo repetitivo ou de molde sem contribuição original; mostre seu teste e sua análise.
 
-## 2. automaçêo e agentes em agentes de ia
+## 2. automação e agentes em agentes de ia
 
 4 vídeos de 4 canais pequenos/médios fizeram 6,0× (mediana) o normal do próprio canal; faixa mais comum: médio (8–20 min).
 
@@ -33,9 +33,9 @@ O radar mostra uma chance, sem promessa de dinheiro ou views.
 | --- | --- | --- | --- | --- |
 | 4 | 4 | 9,0× | 35.000 | 37,5 |
 
-**Formato:** tutorial de tela gravada com a sua narraçêo explicando cada passo; mostre um caso do começo ao fim.
+**Formato:** tutorial de tela gravada com a sua narração explicando cada passo; mostre um caso do começo ao fim.
 
-**Cuidado:** O YouTube nêo monetiza conteúdo repetitivo ou de molde sem contribuiçêo original; mostre seu teste e sua análise.
+**Cuidado:** O YouTube não monetiza conteúdo repetitivo ou de molde sem contribuição original; mostre seu teste e sua análise.
 
 ## 3. curso ou guia completo do zero em agentes de ia
 
@@ -45,9 +45,9 @@ O radar mostra uma chance, sem promessa de dinheiro ou views.
 | --- | --- | --- | --- | --- |
 | 4 | 4 | 6,0× | 11.000 | 25,5 |
 
-**Formato:** tutorial de tela gravada com a sua narraçêo explicando cada passo; mostre um caso do começo ao fim.
+**Formato:** tutorial de tela gravada com a sua narração explicando cada passo; mostre um caso do começo ao fim.
 
-**Cuidado:** O YouTube nêo monetiza conteúdo repetitivo ou de molde sem contribuiçêo original; mostre seu teste e sua análise.
+**Cuidado:** O YouTube não monetiza conteúdo repetitivo ou de molde sem contribuição original; mostre seu teste e sua análise.
 
 ## 4. geral do nicho em agentes de ia
 
@@ -57,9 +57,9 @@ O radar mostra uma chance, sem promessa de dinheiro ou views.
 | --- | --- | --- | --- | --- |
 | 2 | 2 | 4,0× | 32.500 | 52,0 |
 
-**Formato:** explicaçêo com quadro/diagrama animado e a sua voz, usando um exemplo próprio; organize em capítulos com práticas diferentes.
+**Formato:** explicação com quadro/diagrama animado e a sua voz, usando um exemplo próprio; organize em capítulos com práticas diferentes.
 
-**Cuidado:** O YouTube nêo monetiza conteúdo repetitivo ou de molde sem contribuiçêo original; mostre seu teste e sua análise.
+**Cuidado:** O YouTube não monetiza conteúdo repetitivo ou de molde sem contribuição original; mostre seu teste e sua análise.
 
 ## 5. curso ou guia completo do zero em chatgpt
 
@@ -69,9 +69,9 @@ O radar mostra uma chance, sem promessa de dinheiro ou views.
 | --- | --- | --- | --- | --- |
 | 2 | 2 | 4,0× | 4.500 | 24,5 |
 
-**Formato:** tutorial de tela gravada com a sua narraçêo explicando cada passo; resolva uma dúvida com uma demonstraçêo.
+**Formato:** tutorial de tela gravada com a sua narração explicando cada passo; resolva uma dúvida com uma demonstração.
 
-**Cuidado:** O YouTube nêo monetiza conteúdo repetitivo ou de molde sem contribuiçêo original; mostre seu teste e sua análise.
+**Cuidado:** O YouTube não monetiza conteúdo repetitivo ou de molde sem contribuição original; mostre seu teste e sua análise.
 
 ## Sinais fracos
 
@@ -79,7 +79,7 @@ O radar mostra uma chance, sem promessa de dinheiro ou views.
 
 ## Fora do método
 
-- humor e reaçêo em agentes de ia: 4 vídeos; 4 canais; mediana 4,5×; máximo 9,0×; 51.000 views; médio (8–20 min); idade mediana 45,5 h. Depende de reaçêo ou personagem; fora do método sem rosto.
+- humor e reação em agentes de ia: 4 vídeos; 4 canais; mediana 4,5×; máximo 9,0×; 51.000 views; médio (8–20 min); idade mediana 45,5 h. Depende de reação ou personagem; fora do método sem rosto.
 
 ## As 5 etapas
 

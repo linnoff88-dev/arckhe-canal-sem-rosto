@@ -7,4 +7,4 @@
 - Relatórios públicos sem fontes e detalhes privados opcionais.
 - Verificador de referências com saída mascarada.
 - Método em cinco etapas e regras oficiais conferidas.
-- Exemplo com 30 vídeos sintéticos e testes com biblioteca padrêo.
+- Exemplo com 30 vídeos sintéticos e testes com biblioteca padrão.
