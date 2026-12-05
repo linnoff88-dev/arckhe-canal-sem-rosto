@@ -1,6 +1,6 @@
 # 1. Escolher o assunto
 
-**O que fazer:** abra o [kit youtube-bombando](https://inematds.github.io/youtube-bombando/guia/), escolha seus nichos e gere ou baixe `dados.json`. Salve os dados reais fora deste repositório.
+**O que fazer:** abra o [kit youtube-bombando](https://linnoff88-dev.github.io/arckhe-youtube-bombando/guia/), escolha seus nichos e gere ou baixe `dados.json`. Salve os dados reais fora deste repositório.
 
 **Comando:**
 

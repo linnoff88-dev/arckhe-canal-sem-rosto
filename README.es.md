@@ -2,17 +2,17 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Tu canal sin rostro](guia/assets/banner-es.jpg)](https://inematds.github.io/canal-sem-rosto/guia/es/)
+[![Tu canal sin rostro](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/guia/es/)
 
 > Puedes tener un canal sin mostrar tu rostro. Lo que lo hace crecer es el tema adecuado, no la cámara.
 
 ## Qué es
 
-Mucha gente quiere tener un canal sobre IA, pero no quiere aparecer. En nuestro radar de YouTube, lo que más impulsó las vistas fue el tema, no quién aparece. El **canal sin rostro con radar** es un método de 5 etapas y un kit gratis: lee el radar de lo que está en auge, separa los temas en los que canales pequeños y medianos rompieron la burbuja y sugiere ideas con los números y un formato sin rostro para cada una. Necesitas una computadora con Python y el radar [youtube-bombando](https://inematds.github.io/youtube-bombando/guia/) (también gratis). No hay promesa de dinero ni de vistas: el radar muestra una oportunidad.
+Mucha gente quiere tener un canal sobre IA, pero no quiere aparecer. En nuestro radar de YouTube, lo que más impulsó las vistas fue el tema, no quién aparece. El **canal sin rostro con radar** es un método de 5 etapas y un kit gratis: lee el radar de lo que está en auge, separa los temas en los que canales pequeños y medianos rompieron la burbuja y sugiere ideas con los números y un formato sin rostro para cada una. Necesitas una computadora con Python y el radar [youtube-bombando](https://linnoff88-dev.github.io/arckhe-youtube-bombando/guia/) (también gratis). No hay promesa de dinero ni de vistas: el radar muestra una oportunidad.
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/canal-sem-rosto/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-canal-sem-rosto/guia/es/**
 
 🎬 Video (en portugués): https://www.youtube.com/watch?v=HqBKgxhUHak · Short: https://youtube.com/shorts/LQY5YGVvTHE
 
@@ -48,7 +48,7 @@ python3 pautas.py
 python3 pautas.py /caminho/dados.json --saida saida --n 10 --piso-views 1000 --fator 3 --amostra 5
 ```
 
-El radar guarda el archivo en `painel/dados.json`, dentro de su carpeta. Si no indicas una ruta, el kit busca en la carpeta contigua (`../youtube-bombando/painel/dados.json`), en `~/projetos/youtube-bombando/painel/dados.json` y en `~/youtube-bombando/painel/dados.json`. Si no lo encuentra, indica dónde buscó y termina con el código 2. Genera o descarga los datos siguiendo la [guía del radar](https://inematds.github.io/youtube-bombando/guia/). Mantén los datos reales fuera del repositorio.
+El radar guarda el archivo en `painel/dados.json`, dentro de su carpeta. Si no indicas una ruta, el kit busca en la carpeta contigua (`../youtube-bombando/painel/dados.json`), en `~/projetos/youtube-bombando/painel/dados.json` y en `~/youtube-bombando/painel/dados.json`. Si no lo encuentra, indica dónde buscó y termina con el código 2. Genera o descarga los datos siguiendo la [guía del radar](https://linnoff88-dev.github.io/arckhe-youtube-bombando/guia/). Mantén los datos reales fuera del repositorio.
 
 ## Cómo funciona el filtro
 
@@ -77,7 +77,7 @@ Consulta el [método completo](metodo/README.md) y las [reglas de YouTube verifi
 
 ## El proceso, de principio a fin
 
-1. 🧠 **Tú:** elige un tema amplio y genera/descarga `dados.json` en la herramienta del [radar](https://inematds.github.io/youtube-bombando/guia/).
+1. 🧠 **Tú:** elige un tema amplio y genera/descarga `dados.json` en la herramienta del [radar](https://linnoff88-dev.github.io/arckhe-youtube-bombando/guia/).
 2. ⚙️ **Script:** ejecuta `python3 pautas.py /caminho/dados.json`. Lee los números en `saida/pautas.md`.
 3. 🧠 **Tú:** elige un tema con al menos dos canales. Escribe un problema, una promesa y una prueba propia en tu editor de texto. Sigue [el guion](metodo/2-roteiro-com-gancho.md).
 4. 🧠 **Tú:** graba la pantalla o dibuja un diagrama, haz la prueba y explícalo con tu narración o escritura. Usa tu grabador de pantalla y editor de video.
